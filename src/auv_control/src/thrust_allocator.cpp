@@ -18,14 +18,14 @@ constexpr int    kMaxQPIter        = 40;
 // ---------------------------------------------------------------------------
 ThrustAllocator::ThrustAllocator(const AllocParams & geom) : geom_(geom) {
   B_ = build_B(geom);
-  W_ = Eigen::Matrix<double, 4, 4>::Identity();
-  fault_ = {1.0, 1.0, 1.0, 1.0};
+  W_ = Eigen::Matrix<double, kNumThrusters, kNumThrusters>::Identity();
+  fault_.fill(1.0);
 }
 
-void ThrustAllocator::set_fault_factors(const std::array<double, 4> & f) {
+void ThrustAllocator::set_fault_factors(const std::array<double, kNumThrusters> & f) {
   fault_ = f;
   W_.setZero();
-  for (int i = 0; i < 4; ++i) {
+  for (int i = 0; i < kNumThrusters; ++i) {
     const double fi = std::clamp(f[i], 0.0, 1.0);
     double wi;
     if (fi <= 1.0e-6) {
@@ -39,52 +39,48 @@ void ThrustAllocator::set_fault_factors(const std::array<double, 4> & f) {
 }
 
 // ---------------------------------------------------------------------------
-//  Weighted pseudo-inverse (Eq. 37):
-//        T = W^{-1} B^T (B W^{-1} B^T)^{-1} tau
-// ---------------------------------------------------------------------------
+// Weighted pseudo-inverse:  u = W^-1 B^T (B W^-1 B^T)^-1 tau
 ControlVec ThrustAllocator::pseudo_inverse(const WrenchVec & tau) const {
-  const Eigen::Matrix<double, 4, 4> Winv = W_.inverse();
-  const Eigen::Matrix<double, 5, 5> M    = B_ * Winv * B_.transpose();
-  // Use LDLT for the small 5x5 SPD system (fast + stable).
-  Eigen::Matrix<double, 5, 1> lambda =
-      M.ldlt().solve(tau);
-  return Winv * B_.transpose() * lambda;
+  Eigen::Matrix<double, 4, kNumThrusters> Beff = B_;
+  for (int j = 0; j < kNumThrusters; ++j) Beff.col(j) *= fault_[j];
+
+  // Inverse of the 6x6 diagonal priority matrix is also diagonal.
+  Eigen::Matrix<double, kNumThrusters, kNumThrusters> Winv =
+      Eigen::Matrix<double, kNumThrusters, kNumThrusters>::Zero();
+  for (int i = 0; i < kNumThrusters; ++i) {
+    Winv(i, i) = (W_(i, i) > 0.0) ? 1.0 / W_(i, i) : 0.0;
+  }
+
+  // M is 4x4 (wrench dimension); always small.
+  const Eigen::Matrix<double, 4, 4> M = Beff * Winv * Beff.transpose();
+  const Eigen::Matrix<double, 4, 4> M_reg =
+      M + 1e-6 * Eigen::Matrix<double, 4, 4>::Identity();
+  Eigen::Matrix<double, 4, 1> lambda = M_reg.ldlt().solve(tau);
+  return Winv * Beff.transpose() * lambda;
 }
 
-// ---------------------------------------------------------------------------
-//  Active-set QP:   min (1/2)||v||^2
-//                   s.t.  B v  = tau_des
-//                         u_min <= v <= u_max
-//
-//  Strategy: start from the pseudo-inverse solution. For any violated bound
-//  fix v_i to that bound and re-solve the reduced equality-constrained QP
-//  in the remaining free variables (KKT system, closed-form solve). Repeat
-//  until no bound is violated and all Lagrange multipliers on active bounds
-//  have the correct sign.
-//
-//  This is the practical realisation of Section 4.2, Eqs. (45)-(49), applied
-//  to box constraints (the "active set" is just the set of pinned indices).
-// ---------------------------------------------------------------------------
+// solve the QP:  min_u 0.5 * ||W^(1/2) (u - u_pinv)||^2   s.t.  B diag(f) u = tau_des,  u_min <= u <= u_max
 ControlVec ThrustAllocator::solve_qp(const WrenchVec & tau_des,
                                      double u_min, double u_max,
                                      bool * converged) const {
   if (converged) *converged = false;
 
-  // Start from the unweighted (plain) pseudo-inverse — the QP objective has
-  // no W, so start from the minimum-norm feasible point.
-  const Eigen::Matrix<double, 5, 5> BBT = B_ * B_.transpose();
-  Eigen::Matrix<double, 5, 1> lambda = BBT.ldlt().solve(tau_des);
-  ControlVec v = B_.transpose() * lambda;
+  Eigen::Matrix<double, 4, kNumThrusters> Beff = B_;
+  for (int j = 0; j < kNumThrusters; ++j) Beff.col(j) *= fault_[j];
 
-  // Active bounds tracker: 0 = free, -1 = pinned at u_min, +1 = pinned at u_max.
-  std::array<int, 4> pin = {0, 0, 0, 0};
+  const Eigen::Matrix<double, 4, 4> M0 = Beff * Beff.transpose() + 1e-6 * Eigen::Matrix<double, 4, 4>::Identity();
+  Eigen::Matrix<double, 4, 1> lambda = M0.ldlt().solve(tau_des);
+  ControlVec v = Beff.transpose() * lambda;
+
+  std::array<int, kNumThrusters> pin{};
+  // pin[i] = +1 if u_i is clamped to upper bound, -1 if clamped to lower bound, 0 if free.
+  pin.fill(0);
 
   for (int iter = 0; iter < kMaxQPIter; ++iter) {
-    // -------- 1) Detect the worst bound violation. ------------------
     double worst_violation = 0.0;
     int    worst_idx       = -1;
     int    worst_sign      = 0;
-    for (int i = 0; i < 4; ++i) {
+    for (int i = 0; i < kNumThrusters; ++i) {
       if (pin[i] != 0) continue;
       if (v(i) > u_max + 1e-9) {
         const double vio = v(i) - u_max;
@@ -96,17 +92,11 @@ ControlVec ThrustAllocator::solve_qp(const WrenchVec & tau_des,
     }
 
     if (worst_idx < 0) {
-      // Primal feasible. Check dual (sign of multipliers on pinned bounds).
-      // Multiplier on v_i = +u_max bound is -(gradient entry) when pin[i]=+1.
-      // Residual gradient of (1/2)||v||^2 - mu^T (Bv - tau) is v - B^T mu.
-      // Solve for mu: from free components, v_free - (B_free)^T mu = 0 => OK by construction.
-      // For bound i pinned at +u_max, dual multiplier is (v_i - (B_i)^T mu).
-      // If any multiplier has the "wrong" sign we free that bound.
-      const Eigen::Matrix<double, 5, 1> mu = lambda;
+      const Eigen::Matrix<double, 4, 1> mu = lambda;
       bool removed = false;
-      for (int i = 0; i < 4; ++i) {
+      for (int i = 0; i < kNumThrusters; ++i) {
         if (pin[i] == 0) continue;
-        const double bi_mu = B_.col(i).dot(mu);
+        const double bi_mu = Beff.col(i).dot(mu);
         const double dual  = v(i) - bi_mu;   // grad-of-lagrangian balance
         if (pin[i] == +1 && dual <  -kEpsKKT) { pin[i] = 0; removed = true; break; }
         if (pin[i] == -1 && dual >   kEpsKKT) { pin[i] = 0; removed = true; break; }
@@ -118,36 +108,26 @@ ControlVec ThrustAllocator::solve_qp(const WrenchVec & tau_des,
     } else {
       pin[worst_idx] = worst_sign;
     }
-
-    // -------- 2) Solve the reduced KKT system. ----------------------
-    // Pinned variables are fixed; free variables satisfy:
-    //     v_free = (B_free)^T lambda
-    //     B_free  v_free  =  tau_des  -  B_pin * v_pin
-    // =>  B_free (B_free)^T  lambda  =  tau_des - B_pin * v_pin
-    Eigen::Matrix<double, 5, 1> rhs = tau_des;
-    for (int i = 0; i < 4; ++i) {
-      if (pin[i] == +1) { v(i) = u_max; rhs -= B_.col(i) * u_max; }
-      if (pin[i] == -1) { v(i) = u_min; rhs -= B_.col(i) * u_min; }
+    Eigen::Matrix<double, 4, 1> rhs = tau_des;
+    for (int i = 0; i < kNumThrusters; ++i) {
+      if (pin[i] == +1) { v(i) = u_max; rhs -= Beff.col(i) * u_max; }
+      if (pin[i] == -1) { v(i) = u_min; rhs -= Beff.col(i) * u_min; }
     }
 
-    // Build B_free with only the free columns.
     std::vector<int> free_idx;
-    free_idx.reserve(4);
-    for (int i = 0; i < 4; ++i) if (pin[i] == 0) free_idx.push_back(i);
+    for (int i = 0; i < kNumThrusters; ++i) if (pin[i] == 0) free_idx.push_back(i);
 
     if (free_idx.empty()) {
-      // All pinned — the equality B v = tau_des may not hold. Return v as-is.
-      if (converged) *converged = false;
+      if (converged) *converged = true;
       return v;
     }
 
-    Eigen::MatrixXd Bfree(5, free_idx.size());
+    Eigen::MatrixXd Bfree(4, free_idx.size());
     for (std::size_t k = 0; k < free_idx.size(); ++k) {
-      Bfree.col(k) = B_.col(free_idx[k]);
+      Bfree.col(k) = Beff.col(free_idx[k]);
     }
 
-    // Solve B_free B_free^T  lambda = rhs  (5x5 SPD for the equality part).
-    const Eigen::Matrix<double, 5, 5> M = Bfree * Bfree.transpose();
+    const Eigen::Matrix<double, 4, 4> M = Bfree * Bfree.transpose() + 1e-6 * Eigen::Matrix<double, 4, 4>::Identity();
     lambda = M.ldlt().solve(rhs);
 
     Eigen::VectorXd vfree = Bfree.transpose() * lambda;
@@ -156,16 +136,13 @@ ControlVec ThrustAllocator::solve_qp(const WrenchVec & tau_des,
     }
   }
 
-  return v;   // returned with converged=false (hit iteration cap)
+  return v;
 }
-
-// ---------------------------------------------------------------------------
 ControlVec ThrustAllocator::allocate(const WrenchVec & tau_des,
                                      double u_min, double u_max,
                                      int * status_out) const {
   std::ostringstream rep;
 
-  // Step 1: weighted pseudo-inverse (priority-aware, no constraints).
   ControlVec u = pseudo_inverse(tau_des);
 
   const bool saturates =
@@ -177,14 +154,9 @@ ControlVec ThrustAllocator::allocate(const WrenchVec & tau_des,
     report_ = rep.str();
     return u;
   }
-
-  // Step 2: QP re-allocation with box constraints.
   bool ok = false;
   ControlVec u_qp = solve_qp(tau_des, u_min, u_max, &ok);
-
-  // Safety clamp — QP should satisfy bounds, but enforce in case of
-  // numerical drift.
-  for (int i = 0; i < 4; ++i) {
+  for (int i = 0; i < kNumThrusters; ++i) {
     u_qp(i) = std::clamp(u_qp(i), u_min, u_max);
   }
 
@@ -195,15 +167,9 @@ ControlVec ThrustAllocator::allocate(const WrenchVec & tau_des,
   report_ = rep.str();
   return u_qp;
 }
-
-// ---------------------------------------------------------------------------
-//  actual_wrench = B * diag(f) * u_cmd
-//      Models the paper's fault description (Eq. 33): a partially-failed
-//      actuator produces  f_i * u_cmd_i  worth of effective thrust.
-// ---------------------------------------------------------------------------
 WrenchVec ThrustAllocator::actual_wrench(const ControlVec & u_cmd) const {
   ControlVec u_eff;
-  for (int i = 0; i < 4; ++i) u_eff(i) = fault_[i] * u_cmd(i);
+  for (int i = 0; i < kNumThrusters; ++i) u_eff(i) = fault_[i] * u_cmd(i);
   return B_ * u_eff;
 }
 

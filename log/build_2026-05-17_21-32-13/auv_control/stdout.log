@@ -1,0 +1,9 @@
+[  7%] Built target auv_control__rosidl_generator_c
+[  9%] Built target auv_control__cpp
+[ 12%] Built target auv_control__rs
+[ 19%] Built target auv_control_core
+[35m[1mConsolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_c[0m
+[ 24%] Built target reference_generator_node
+[35m[1mConsolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_c[0m
+[ 31%] Built target auv_control__rosidl_typesupport_introspection_c
+[ 39%] Built target auv_control__rosidl_typesupport_fastrtps_c

@@ -27,7 +27,7 @@
 
 namespace auv_control {
 
-using Gain = Eigen::Matrix<double, 4, 5>;   // K_j
+using Gain = Eigen::Matrix<double, 4, 5>;   // K_j  (wrench-shaped output)
 
 class TSFuzzyController {
  public:
@@ -36,12 +36,17 @@ class TSFuzzyController {
   // Compute sum_j mu_j(theta) * K_j * (x - x_ref)  — Eq. (13) of the paper.
   //   x       : current state [u v w q r]^T
   //   x_ref   : desired state [u_ref v_ref w_ref q_ref r_ref]^T
-  //   returns : virtual actuator command u_virtual (4-dim).
-  ControlVec compute(const StateVec & x, const StateVec & x_ref) const;
+  WrenchVec compute(const StateVec & x, const StateVec & x_ref) const;
+
+  void set_fault_factors(const std::array<double, kNumThrusters> & f);
+
+  void set_dt(double dt) { dt_ = dt; }
 
   // Last set of membership weights mu_j (for logging / inspection).
   const std::array<double, 6> & last_weights() const { return mu_; }
 
+  // Clear the accumulated error integral to prevent windup during transitions.
+  void reset_integral() const { error_integral_.setZero(); }
  private:
   // ---- Membership functions (Eqs. 18, 19) ----
   //   M_theta1=0.5(t) = (2 + sin(theta1))/5
@@ -57,9 +62,13 @@ class TSFuzzyController {
 
   // Six operating-point gain matrices K_1 .. K_6 (Eqs. 20-25).
   std::array<Gain, 6> K_;
+  Gain Ki_;
 
   // Cached membership weights mu_1..mu_6 from the last compute() call.
   mutable std::array<double, 6> mu_{};
+  std::array<double, kNumThrusters> fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};
+  mutable StateVec error_integral_ = StateVec::Zero();
+  double dt_ = 0.02;   // default 50Hz
 };
 
 }  // namespace auv_control

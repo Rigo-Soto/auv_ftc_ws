@@ -1,0 +1,23 @@
+[0.009s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo': AMENT_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo -- -j8 -l8
+[0.072s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo' returned '0': AMENT_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo -- -j8 -l8
+[0.073s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo': AMENT_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble /usr/bin/cmake --install /home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo
+[0.081s] -- Install configuration: ""
+[0.082s] -- Execute custom install script
+[0.083s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/worlds/underwater.world
+[0.083s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/launch/gazebo.launch.py
+[0.083s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/ament_index/resource_index/package_run_dependencies/auv_gazebo
+[0.084s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/ament_index/resource_index/parent_prefix_path/auv_gazebo
+[0.084s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/environment/ament_prefix_path.sh
+[0.084s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/environment/ament_prefix_path.dsv
+[0.084s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/environment/path.sh
+[0.085s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/environment/path.dsv
+[0.085s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/local_setup.bash
+[0.085s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/local_setup.sh
+[0.086s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/local_setup.zsh
+[0.086s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/local_setup.dsv
+[0.086s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/package.dsv
+[0.097s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/ament_index/resource_index/packages/auv_gazebo
+[0.097s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/cmake/auv_gazeboConfig.cmake
+[0.097s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/cmake/auv_gazeboConfig-version.cmake
+[0.098s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo/share/auv_gazebo/package.xml
+[0.101s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo' returned '0': AMENT_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble /usr/bin/cmake --install /home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo

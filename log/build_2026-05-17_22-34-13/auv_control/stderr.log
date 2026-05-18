@@ -1,0 +1,4 @@
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/ts_fuzzy.cpp:[m[K In member function ‘[01m[Kauv_control::WrenchVec auv_control::TSFuzzyController::compute(const StateVec&, const StateVec&) const[m[K’:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/ts_fuzzy.cpp:102:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Ksaturated[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  102 |   bool [01;35m[Ksaturated[m[K = false;
+      |        [01;35m[K^~~~~~~~~[m[K

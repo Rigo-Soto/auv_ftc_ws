@@ -1,0 +1,1 @@
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_gazebo/ament_cmake_core/auv_gazeboConfig.cmake

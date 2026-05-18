@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "auv_control__rs",
+		"source" : "/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control/auv_control__rs"
+	}
+}

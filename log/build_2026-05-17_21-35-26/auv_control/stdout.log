@@ -1,0 +1,42 @@
+Consolidate compiler generated dependencies of target auv_control__rosidl_generator_c
+Consolidate compiler generated dependencies of target reference_generator_node
+Consolidate compiler generated dependencies of target auv_control_core
+[  2%] Built target auv_control__rs
+[  4%] Built target auv_control__cpp
+[ 12%] Built target auv_control__rosidl_generator_c
+[ 17%] Built target reference_generator_node
+[ 17%] Built target ament_cmake_python_copy_auv_control
+[ 24%] Built target auv_control_core
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_cpp
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_cpp
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_c
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_cpp
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_c
+Consolidate compiler generated dependencies of target test_allocator
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_c
+[ 31%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[ 39%] Built target auv_control__rosidl_typesupport_c
+[ 46%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[ 53%] Built target auv_control__rosidl_typesupport_cpp
+[ 60%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[ 65%] Built target test_allocator
+[ 73%] Built target auv_control__rosidl_typesupport_introspection_c
+Consolidate compiler generated dependencies of target auv_controller_node
+[ 75%] Building CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o
+[ 73%] Built target auv_control
+[ 78%] Built target auv_control__py
+Consolidate compiler generated dependencies of target auv_control__rosidl_generator_py
+[ 82%] Built target auv_control__rosidl_generator_py
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_c__pyext
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_c__pyext
+Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[ 92%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[ 92%] Built target auv_control__rosidl_typesupport_c__pyext
+[ 97%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+running egg_info
+writing auv_control.egg-info/PKG-INFO
+writing dependency_links to auv_control.egg-info/dependency_links.txt
+writing top-level names to auv_control.egg-info/top_level.txt
+reading manifest file 'auv_control.egg-info/SOURCES.txt'
+writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[ 97%] Built target ament_cmake_python_build_auv_control_egg

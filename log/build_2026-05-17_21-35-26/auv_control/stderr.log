@@ -1,0 +1,7 @@
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:41:10: fatal error: auv_control/fault_estimator.hpp: No such file or directory
+   41 | #include "auv_control/fault_estimator.hpp"   // MEJORA 1
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/auv_controller_node.dir/build.make:76: CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:645: CMakeFiles/auv_controller_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

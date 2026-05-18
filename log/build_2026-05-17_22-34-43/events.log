@@ -1,0 +1,228 @@
+[0.000000] (-) TimerEvent: {}
+[0.000098] (-) JobUnselected: {'identifier': 'auv_bringup'}
+[0.000152] (-) JobUnselected: {'identifier': 'auv_dashboard'}
+[0.000172] (-) JobUnselected: {'identifier': 'auv_description'}
+[0.000201] (-) JobUnselected: {'identifier': 'auv_gazebo'}
+[0.000234] (auv_control) JobQueued: {'identifier': 'auv_control', 'dependencies': OrderedDict()}
+[0.000253] (auv_control) JobStarted: {'identifier': 'auv_control'}
+[0.008126] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'cmake'}
+[0.008762] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'build'}
+[0.009450] (auv_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', '--', '-j8', '-l8'], 'cwd': '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', ''), ('USER', 'rigosoto'), ('LC_TIME', 'es_MX.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib:/home/rigosoto/microros_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rigosoto'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/rigosoto/Desktop/auv_ftc_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_MX.UTF-8'), ('SYSTEMD_EXEC_PID', '81186'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/rigosoto/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install:/home/rigosoto/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rigosoto'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rigosoto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/rigosoto/miniconda3/condabin:/home/rigosoto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/RIgoSoto:@/tmp/.ICE-unix/2088,unix/RIgoSoto:/tmp/.ICE-unix/2088'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_MX.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c992db78_47a6_48dd_8a12_dab9d9007188'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MAMBA_ROOT_PREFIX', '/home/rigosoto/miniforge3'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'es_MX.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BR42N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.671'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/rigosoto/miniconda3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/rigosoto/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_MX.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('LC_MEASUREMENT', 'es_MX.UTF-8'), ('_CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('MAMBA_EXE', '/home/rigosoto/miniforge3/bin/mamba'), ('LC_IDENTIFICATION', 'es_MX.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_MX.UTF-8'), ('CONDA_PREFIX', ''), ('LC_PAPER', 'es_MX.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble')]), 'shell': False}
+[0.065559] (auv_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target auv_control_core\x1b[0m\n'}
+[0.070882] (auv_control) StdoutLine: {'line': b'[  2%] Built target auv_control__rs\n'}
+[0.077220] (auv_control) StdoutLine: {'line': b'[  4%] Built target auv_control__cpp\n'}
+[0.077483] (auv_control) StdoutLine: {'line': b'[ 12%] Built target auv_control__rosidl_generator_c\n'}
+[0.088368] (auv_control) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_auv_control\n'}
+[0.088644] (auv_control) StdoutLine: {'line': b'[ 17%] Built target reference_generator_node\n'}
+[0.090547] (auv_control) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/auv_control_core.dir/src/ts_fuzzy.cpp.o\x1b[0m\n'}
+[0.101797] (-) TimerEvent: {}
+[0.113772] (auv_control) StdoutLine: {'line': b'[ 26%] Built target auv_control__rosidl_typesupport_fastrtps_cpp\n'}
+[0.116070] (auv_control) StdoutLine: {'line': b'[ 34%] Built target auv_control__rosidl_typesupport_introspection_cpp\n'}
+[0.116452] (auv_control) StdoutLine: {'line': b'[ 41%] Built target auv_control__rosidl_typesupport_cpp\n'}
+[0.118592] (auv_control) StdoutLine: {'line': b'[ 48%] Built target auv_control__rosidl_typesupport_fastrtps_c\n'}
+[0.121168] (auv_control) StdoutLine: {'line': b'[ 56%] Built target auv_control__rosidl_typesupport_introspection_c\n'}
+[0.127546] (auv_control) StdoutLine: {'line': b'[ 63%] Built target auv_control__rosidl_typesupport_c\n'}
+[0.156279] (auv_control) StdoutLine: {'line': b'[ 63%] Built target auv_control\n'}
+[0.177319] (auv_control) StdoutLine: {'line': b'[ 65%] Built target auv_control__py\n'}
+[0.200740] (auv_control) StdoutLine: {'line': b'[ 70%] Built target auv_control__rosidl_generator_py\n'}
+[0.201861] (-) TimerEvent: {}
+[0.231219] (auv_control) StdoutLine: {'line': b'[ 75%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.232525] (auv_control) StdoutLine: {'line': b'[ 80%] Built target auv_control__rosidl_typesupport_introspection_c__pyext\n'}
+[0.233589] (auv_control) StdoutLine: {'line': b'[ 85%] Built target auv_control__rosidl_typesupport_c__pyext\n'}
+[0.301977] (-) TimerEvent: {}
+[0.402078] (auv_control) StdoutLine: {'line': b'running egg_info\n'}
+[0.402285] (-) TimerEvent: {}
+[0.402642] (auv_control) StdoutLine: {'line': b'writing auv_control.egg-info/PKG-INFO\n'}
+[0.402886] (auv_control) StdoutLine: {'line': b'writing dependency_links to auv_control.egg-info/dependency_links.txt\n'}
+[0.403056] (auv_control) StdoutLine: {'line': b'writing top-level names to auv_control.egg-info/top_level.txt\n'}
+[0.405373] (auv_control) StdoutLine: {'line': b"reading manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[0.406055] (auv_control) StdoutLine: {'line': b"writing manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[0.433145] (auv_control) StdoutLine: {'line': b'[ 85%] Built target ament_cmake_python_build_auv_control_egg\n'}
+[0.502423] (-) TimerEvent: {}
+[0.602765] (-) TimerEvent: {}
+[0.703132] (-) TimerEvent: {}
+[0.803493] (-) TimerEvent: {}
+[0.903814] (-) TimerEvent: {}
+[1.004124] (-) TimerEvent: {}
+[1.104463] (-) TimerEvent: {}
+[1.204788] (-) TimerEvent: {}
+[1.305163] (-) TimerEvent: {}
+[1.405496] (-) TimerEvent: {}
+[1.436990] (auv_control) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX shared library libauv_control_core.so\x1b[0m\n'}
+[1.505634] (-) TimerEvent: {}
+[1.605975] (-) TimerEvent: {}
+[1.641854] (auv_control) StdoutLine: {'line': b'[ 90%] Built target auv_control_core\n'}
+[1.654478] (auv_control) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target auv_controller_node\x1b[0m\n'}
+[1.665738] (auv_control) StdoutLine: {'line': b'[ 92%] \x1b[32m\x1b[1mLinking CXX executable test_allocator\x1b[0m\n'}
+[1.673609] (auv_control) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking CXX executable auv_controller_node\x1b[0m\n'}
+[1.706116] (-) TimerEvent: {}
+[1.806435] (-) TimerEvent: {}
+[1.816861] (auv_control) StdoutLine: {'line': b'[ 97%] Built target test_allocator\n'}
+[1.906827] (-) TimerEvent: {}
+[2.009086] (-) TimerEvent: {}
+[2.109574] (-) TimerEvent: {}
+[2.210064] (-) TimerEvent: {}
+[2.310404] (-) TimerEvent: {}
+[2.410738] (-) TimerEvent: {}
+[2.511080] (-) TimerEvent: {}
+[2.548666] (auv_control) StdoutLine: {'line': b'[100%] Built target auv_controller_node\n'}
+[2.560486] (auv_control) CommandEnded: {'returncode': 0}
+[2.561190] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'install'}
+[2.568584] (auv_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control'], 'cwd': '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', ''), ('USER', 'rigosoto'), ('LC_TIME', 'es_MX.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib:/home/rigosoto/microros_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rigosoto'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/rigosoto/Desktop/auv_ftc_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_MX.UTF-8'), ('SYSTEMD_EXEC_PID', '81186'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/rigosoto/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install:/home/rigosoto/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rigosoto'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rigosoto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/rigosoto/miniconda3/condabin:/home/rigosoto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/RIgoSoto:@/tmp/.ICE-unix/2088,unix/RIgoSoto:/tmp/.ICE-unix/2088'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_MX.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c992db78_47a6_48dd_8a12_dab9d9007188'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MAMBA_ROOT_PREFIX', '/home/rigosoto/miniforge3'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'es_MX.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BR42N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.671'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/rigosoto/miniconda3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/rigosoto/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_MX.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('LC_MEASUREMENT', 'es_MX.UTF-8'), ('_CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('MAMBA_EXE', '/home/rigosoto/miniforge3/bin/mamba'), ('LC_IDENTIFICATION', 'es_MX.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_MX.UTF-8'), ('CONDA_PREFIX', ''), ('LC_PAPER', 'es_MX.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble')]), 'shell': False}
+[2.576135] (auv_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[2.576465] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/rosidl_interfaces/auv_control\n'}
+[2.576590] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control\n'}
+[2.576689] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg\n'}
+[2.576817] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_generator_c__visibility_control.h\n'}
+[2.576994] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv\n'}
+[2.577097] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail\n'}
+[2.577198] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__functions.h\n'}
+[2.577312] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__type_support.h\n'}
+[2.577415] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__struct.h\n'}
+[2.577518] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__functions.c\n'}
+[2.577736] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/inject_fault.h\n'}
+[2.577832] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/library_path.sh\n'}
+[2.577940] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/library_path.dsv\n'}
+[2.578045] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_generator_c.so\n'}
+[2.578150] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control\n'}
+[2.578278] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg\n'}
+[2.578425] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[2.578572] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv\n'}
+[2.578842] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail\n'}
+[2.578987] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_fastrtps_c.h\n'}
+[2.579129] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_fastrtps_c.so\n'}
+[2.579277] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control\n'}
+[2.579405] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg\n'}
+[2.579516] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[2.579628] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv\n'}
+[2.579743] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/inject_fault.hpp\n'}
+[2.579899] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail\n'}
+[2.580015] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__traits.hpp\n'}
+[2.580127] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__type_support.hpp\n'}
+[2.580238] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__struct.hpp\n'}
+[2.580423] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__builder.hpp\n'}
+[2.580539] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control\n'}
+[2.580653] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg\n'}
+[2.580876] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[2.580979] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv\n'}
+[2.581073] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail\n'}
+[2.581167] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[2.581279] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/dds_fastrtps\n'}
+[2.581379] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_fastrtps_cpp.so\n'}
+[2.581478] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control\n'}
+[2.581578] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg\n'}
+[2.581684] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[2.581797] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv\n'}
+[2.581907] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail\n'}
+[2.582007] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__type_support.c\n'}
+[2.582106] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_introspection_c.h\n'}
+[2.582206] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_introspection_c.so\n'}
+[2.582311] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_c.so\n'}
+[2.582400] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control\n'}
+[2.582489] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv\n'}
+[2.582578] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail\n'}
+[2.582666] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__type_support.cpp\n'}
+[2.582761] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_introspection_cpp.hpp\n'}
+[2.582818] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_introspection_cpp.so\n'}
+[2.582871] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_cpp.so\n'}
+[2.582923] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/pythonpath.sh\n'}
+[2.582974] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/pythonpath.dsv\n'}
+[2.583025] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info\n'}
+[2.583075] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[2.583126] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[2.583177] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[2.583228] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[2.583294] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control\n'}
+[2.583348] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.583401] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/_auv_control_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[2.583461] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/libauv_control__rosidl_generator_py.so\n'}
+[2.583516] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/_auv_control_s.ep.rosidl_typesupport_c.c\n'}
+[2.583569] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.583624] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/__init__.py\n'}
+[2.583683] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.583750] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv\n'}
+[2.583808] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/__init__.py\n'}
+[2.583863] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/_inject_fault_s.c\n'}
+[2.583916] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/_inject_fault.py\n'}
+[2.583970] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/_auv_control_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[2.607953] (auv_control) StdoutLine: {'line': b"Listing '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control'...\n"}
+[2.608133] (auv_control) StdoutLine: {'line': b"Listing '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv'...\n"}
+[2.611170] (-) TimerEvent: {}
+[2.611650] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.612040] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.612360] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[2.612680] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_generator_py.so\n'}
+[2.612939] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/rust_packages/auv_control\n'}
+[2.613072] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust\n'}
+[2.613208] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/build.rs\n'}
+[2.613382] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src\n'}
+[2.613474] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/lib.rs\n'}
+[2.613567] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/srv\n'}
+[2.613669] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/srv/rmw.rs\n'}
+[2.613826] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/srv.rs\n'}
+[2.613913] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/Cargo.toml\n'}
+[2.613995] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault.idl\n'}
+[2.614077] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault.srv\n'}
+[2.614159] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault_Request.msg\n'}
+[2.614259] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault_Response.msg\n'}
+[2.614355] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control_core.so\n'}
+[2.619174] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/auv_controller_node\n'}
+[2.627332] (auv_control) StdoutLine: {'line': b'-- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/auv_controller_node" to ""\n'}
+[2.627533] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/reference_generator_node\n'}
+[2.627763] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/test_allocator\n'}
+[2.628340] (auv_control) StdoutLine: {'line': b'-- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/test_allocator" to ""\n'}
+[2.628582] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include\n'}
+[2.628693] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control\n'}
+[2.628869] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_params.hpp\n'}
+[2.629024] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/ts_fuzzy.hpp\n'}
+[2.629130] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/thrust_allocator.hpp\n'}
+[2.629249] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/launch\n'}
+[2.629366] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/launch/controller.launch.py\n'}
+[2.629483] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/config\n'}
+[2.629600] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/config/controller_rexrov.yaml\n'}
+[2.629722] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/config/controller.yaml\n'}
+[2.629951] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/inject_fault_cli.py\n'}
+[2.630072] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/scenario_runner.py\n'}
+[2.630254] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/plot_from_bag.py\n'}
+[2.630370] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/package_run_dependencies/auv_control\n'}
+[2.630485] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/parent_prefix_path/auv_control\n'}
+[2.630599] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/ament_prefix_path.sh\n'}
+[2.630713] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/ament_prefix_path.dsv\n'}
+[2.630917] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/path.sh\n'}
+[2.631071] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/path.dsv\n'}
+[2.631186] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.bash\n'}
+[2.631299] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.sh\n'}
+[2.631413] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.zsh\n'}
+[2.631527] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.dsv\n'}
+[2.631640] (auv_control) StdoutLine: {'line': b'-- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/package.dsv\n'}
+[2.631763] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/packages/auv_control\n'}
+[2.631934] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_cExport.cmake\n'}
+[2.632030] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_cExport-noconfig.cmake\n'}
+[2.632125] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[2.632219] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[2.632313] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_cppExport.cmake\n'}
+[2.632407] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[2.632501] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[2.632601] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cExport.cmake\n'}
+[2.632695] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[2.632800] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cExport.cmake\n'}
+[2.632903] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[2.632996] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[2.633089] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[2.633183] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cppExport.cmake\n'}
+[2.633291] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[2.633388] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_pyExport.cmake\n'}
+[2.633484] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_pyExport-noconfig.cmake\n'}
+[2.633582] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/rosidl_cmake-extras.cmake\n'}
+[2.633682] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[2.633829] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[2.633926] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[2.633989] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[2.634097] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[2.634165] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[2.634226] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_controlConfig.cmake\n'}
+[2.634297] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_controlConfig-version.cmake\n'}
+[2.634353] (auv_control) StdoutLine: {'line': b'-- Up-to-date: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/package.xml\n'}
+[2.634810] (auv_control) CommandEnded: {'returncode': 0}
+[2.656115] (auv_control) JobEnded: {'identifier': 'auv_control', 'rc': 0}
+[2.656951] (-) EventReactorShutdown: {}

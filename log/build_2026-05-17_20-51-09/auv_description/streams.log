@@ -1,0 +1,27 @@
+[0.015s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_description -- -j8 -l8
+[0.068s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_description -- -j8 -l8
+[0.092s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rigosoto/Desktop/auv_ftc_ws/build/auv_description
+[0.101s] -- Install configuration: ""
+[0.102s] -- Execute custom install script
+[0.104s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/urdf/auv.urdf.xacro
+[0.107s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/urdf/rexrov.urdf.xacro
+[0.108s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/launch/display.launch.py
+[0.109s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/rviz/auv.rviz
+[0.110s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/meshes/RexROV_no_props.stl
+[0.110s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/meshes/prop.dae
+[0.110s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/ament_index/resource_index/package_run_dependencies/auv_description
+[0.111s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/ament_index/resource_index/parent_prefix_path/auv_description
+[0.111s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/environment/ament_prefix_path.sh
+[0.111s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/environment/ament_prefix_path.dsv
+[0.111s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/environment/path.sh
+[0.112s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/environment/path.dsv
+[0.112s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/local_setup.bash
+[0.112s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/local_setup.sh
+[0.112s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/local_setup.zsh
+[0.113s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/local_setup.dsv
+[0.113s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/package.dsv
+[0.133s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/ament_index/resource_index/packages/auv_description
+[0.139s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/cmake/auv_descriptionConfig.cmake
+[0.140s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/cmake/auv_descriptionConfig-version.cmake
+[0.140s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_description/share/auv_description/package.xml
+[0.145s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rigosoto/Desktop/auv_ftc_ws/build/auv_description

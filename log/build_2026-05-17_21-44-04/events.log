@@ -1,0 +1,368 @@
+[0.000000] (-) TimerEvent: {}
+[0.000234] (-) JobUnselected: {'identifier': 'auv_bringup'}
+[0.000335] (-) JobUnselected: {'identifier': 'auv_dashboard'}
+[0.000356] (-) JobUnselected: {'identifier': 'auv_description'}
+[0.000374] (-) JobUnselected: {'identifier': 'auv_gazebo'}
+[0.000396] (auv_control) JobQueued: {'identifier': 'auv_control', 'dependencies': OrderedDict()}
+[0.000419] (auv_control) JobStarted: {'identifier': 'auv_control'}
+[0.009286] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'cmake'}
+[0.010764] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'build'}
+[0.010810] (auv_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', '--', '-j8', '-l8'], 'cwd': '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', ''), ('USER', 'rigosoto'), ('LC_TIME', 'es_MX.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib:/home/rigosoto/microros_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rigosoto'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/rigosoto/Desktop/auv_ftc_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_MX.UTF-8'), ('SYSTEMD_EXEC_PID', '81186'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/rigosoto/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install:/home/rigosoto/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rigosoto'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rigosoto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/rigosoto/miniconda3/condabin:/home/rigosoto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/RIgoSoto:@/tmp/.ICE-unix/2088,unix/RIgoSoto:/tmp/.ICE-unix/2088'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_MX.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c992db78_47a6_48dd_8a12_dab9d9007188'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MAMBA_ROOT_PREFIX', '/home/rigosoto/miniforge3'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'es_MX.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BR42N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.671'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/rigosoto/miniconda3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/rigosoto/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_MX.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('LC_MEASUREMENT', 'es_MX.UTF-8'), ('_CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('MAMBA_EXE', '/home/rigosoto/miniforge3/bin/mamba'), ('LC_IDENTIFICATION', 'es_MX.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_MX.UTF-8'), ('CONDA_PREFIX', ''), ('LC_PAPER', 'es_MX.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble')]), 'shell': False}
+[0.087238] (auv_control) StdoutLine: {'line': b'[  2%] Built target auv_control__cpp\n'}
+[0.087553] (auv_control) StdoutLine: {'line': b'[  4%] Built target auv_control__rs\n'}
+[0.087725] (auv_control) StdoutLine: {'line': b'[ 12%] Built target auv_control__rosidl_generator_c\n'}
+[0.094040] (auv_control) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/auv_control_core.dir/src/ts_fuzzy.cpp.o\n'}
+[0.095698] (auv_control) StdoutLine: {'line': b'[ 17%] Building CXX object CMakeFiles/auv_control_core.dir/src/thrust_allocator.cpp.o\n'}
+[0.101749] (auv_control) StdoutLine: {'line': b'[ 21%] Built target reference_generator_node\n'}
+[0.102047] (-) TimerEvent: {}
+[0.110136] (auv_control) StdoutLine: {'line': b'[ 21%] Built target ament_cmake_python_copy_auv_control\n'}
+[0.127256] (auv_control) StdoutLine: {'line': b'[ 29%] Built target auv_control__rosidl_typesupport_fastrtps_cpp\n'}
+[0.137725] (auv_control) StdoutLine: {'line': b'[ 36%] Built target auv_control__rosidl_typesupport_cpp\n'}
+[0.137996] (auv_control) StdoutLine: {'line': b'[ 43%] Built target auv_control__rosidl_typesupport_introspection_cpp\n'}
+[0.152800] (auv_control) StdoutLine: {'line': b'[ 51%] Built target auv_control__rosidl_typesupport_introspection_c\n'}
+[0.153033] (auv_control) StdoutLine: {'line': b'[ 58%] Built target auv_control__rosidl_typesupport_fastrtps_c\n'}
+[0.157263] (auv_control) StdoutLine: {'line': b'[ 65%] Built target auv_control__rosidl_typesupport_c\n'}
+[0.184550] (auv_control) StdoutLine: {'line': b'[ 65%] Built target auv_control\n'}
+[0.202167] (-) TimerEvent: {}
+[0.215075] (auv_control) StdoutLine: {'line': b'[ 68%] Built target auv_control__py\n'}
+[0.250071] (auv_control) StdoutLine: {'line': b'[ 73%] Built target auv_control__rosidl_generator_py\n'}
+[0.292885] (auv_control) StdoutLine: {'line': b'[ 78%] Built target auv_control__rosidl_typesupport_introspection_c__pyext\n'}
+[0.293135] (auv_control) StdoutLine: {'line': b'[ 82%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.297316] (auv_control) StdoutLine: {'line': b'[ 87%] Built target auv_control__rosidl_typesupport_c__pyext\n'}
+[0.302242] (-) TimerEvent: {}
+[0.402415] (-) TimerEvent: {}
+[0.502626] (-) TimerEvent: {}
+[0.602808] (-) TimerEvent: {}
+[0.650902] (auv_control) StdoutLine: {'line': b'running egg_info\n'}
+[0.651941] (auv_control) StdoutLine: {'line': b'writing auv_control.egg-info/PKG-INFO\n'}
+[0.652319] (auv_control) StdoutLine: {'line': b'writing dependency_links to auv_control.egg-info/dependency_links.txt\n'}
+[0.652668] (auv_control) StdoutLine: {'line': b'writing top-level names to auv_control.egg-info/top_level.txt\n'}
+[0.657007] (auv_control) StdoutLine: {'line': b"reading manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[0.658254] (auv_control) StdoutLine: {'line': b"writing manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[0.699520] (auv_control) StdoutLine: {'line': b'[ 87%] Built target ament_cmake_python_build_auv_control_egg\n'}
+[0.702907] (-) TimerEvent: {}
+[0.803105] (-) TimerEvent: {}
+[0.903330] (-) TimerEvent: {}
+[1.003559] (-) TimerEvent: {}
+[1.103776] (-) TimerEvent: {}
+[1.204011] (-) TimerEvent: {}
+[1.304224] (-) TimerEvent: {}
+[1.404406] (-) TimerEvent: {}
+[1.504600] (-) TimerEvent: {}
+[1.604822] (-) TimerEvent: {}
+[1.705009] (-) TimerEvent: {}
+[1.805196] (-) TimerEvent: {}
+[1.905389] (-) TimerEvent: {}
+[2.005639] (-) TimerEvent: {}
+[2.105851] (-) TimerEvent: {}
+[2.206048] (-) TimerEvent: {}
+[2.306197] (-) TimerEvent: {}
+[2.406382] (-) TimerEvent: {}
+[2.506559] (-) TimerEvent: {}
+[2.606747] (-) TimerEvent: {}
+[2.706940] (-) TimerEvent: {}
+[2.807116] (-) TimerEvent: {}
+[2.907327] (-) TimerEvent: {}
+[3.007501] (-) TimerEvent: {}
+[3.107693] (-) TimerEvent: {}
+[3.207871] (-) TimerEvent: {}
+[3.308049] (-) TimerEvent: {}
+[3.408196] (-) TimerEvent: {}
+[3.508371] (-) TimerEvent: {}
+[3.608580] (-) TimerEvent: {}
+[3.708771] (-) TimerEvent: {}
+[3.808988] (-) TimerEvent: {}
+[3.909158] (-) TimerEvent: {}
+[4.009351] (-) TimerEvent: {}
+[4.109521] (-) TimerEvent: {}
+[4.209720] (-) TimerEvent: {}
+[4.310163] (-) TimerEvent: {}
+[4.410399] (-) TimerEvent: {}
+[4.510605] (-) TimerEvent: {}
+[4.610811] (-) TimerEvent: {}
+[4.710970] (-) TimerEvent: {}
+[4.811185] (-) TimerEvent: {}
+[4.911368] (-) TimerEvent: {}
+[5.011571] (-) TimerEvent: {}
+[5.111776] (-) TimerEvent: {}
+[5.211974] (-) TimerEvent: {}
+[5.312172] (-) TimerEvent: {}
+[5.412375] (-) TimerEvent: {}
+[5.512548] (-) TimerEvent: {}
+[5.612729] (-) TimerEvent: {}
+[5.712901] (-) TimerEvent: {}
+[5.813069] (-) TimerEvent: {}
+[5.913268] (-) TimerEvent: {}
+[6.013436] (-) TimerEvent: {}
+[6.113612] (-) TimerEvent: {}
+[6.213837] (-) TimerEvent: {}
+[6.314008] (-) TimerEvent: {}
+[6.414218] (-) TimerEvent: {}
+[6.514393] (-) TimerEvent: {}
+[6.614562] (-) TimerEvent: {}
+[6.714728] (-) TimerEvent: {}
+[6.814910] (-) TimerEvent: {}
+[6.915071] (-) TimerEvent: {}
+[7.015232] (-) TimerEvent: {}
+[7.115399] (-) TimerEvent: {}
+[7.215619] (-) TimerEvent: {}
+[7.315833] (-) TimerEvent: {}
+[7.416039] (-) TimerEvent: {}
+[7.439828] (auv_control) StdoutLine: {'line': b'[ 90%] Linking CXX shared library libauv_control_core.so\n'}
+[7.516225] (-) TimerEvent: {}
+[7.616501] (-) TimerEvent: {}
+[7.695804] (auv_control) StdoutLine: {'line': b'[ 90%] Built target auv_control_core\n'}
+[7.716585] (-) TimerEvent: {}
+[7.717916] (auv_control) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target auv_controller_node\n'}
+[7.723638] (auv_control) StdoutLine: {'line': b'[ 92%] Building CXX object CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o\n'}
+[7.735595] (auv_control) StdoutLine: {'line': b'[ 95%] Building CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o\n'}
+[7.816815] (-) TimerEvent: {}
+[7.917017] (-) TimerEvent: {}
+[8.017198] (-) TimerEvent: {}
+[8.117385] (-) TimerEvent: {}
+[8.217627] (-) TimerEvent: {}
+[8.317977] (-) TimerEvent: {}
+[8.418312] (-) TimerEvent: {}
+[8.518542] (-) TimerEvent: {}
+[8.618737] (-) TimerEvent: {}
+[8.718951] (-) TimerEvent: {}
+[8.819169] (-) TimerEvent: {}
+[8.919402] (-) TimerEvent: {}
+[9.019578] (-) TimerEvent: {}
+[9.119794] (-) TimerEvent: {}
+[9.219972] (-) TimerEvent: {}
+[9.221174] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp: In function \xe2\x80\x98void run(const string&, const std::array<double, 4>&, double, double)\xe2\x80\x99:\n'}
+[9.221433] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:39:27: error: cannot convert \xe2\x80\x98const std::array<double, 4>\xe2\x80\x99 to \xe2\x80\x98const std::array<double, 6>&\xe2\x80\x99\n'}
+[9.221570] (auv_control) StderrLine: {'line': b'   39 |   alloc.set_fault_factors(faults);\n'}
+[9.221702] (auv_control) StderrLine: {'line': b'      |                           ^~~~~~\n'}
+[9.221834] (auv_control) StderrLine: {'line': b'      |                           |\n'}
+[9.221961] (auv_control) StderrLine: {'line': b'      |                           const std::array<double, 4>\n'}
+[9.222091] (auv_control) StderrLine: {'line': b'In file included from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:18:\n'}
+[9.222236] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/thrust_allocator.hpp:43:68: note:   initializing argument 1 of \xe2\x80\x98void auv_control::ThrustAllocator::set_fault_factors(const std::array<double, 6>&)\xe2\x80\x99\n'}
+[9.222368] (auv_control) StderrLine: {'line': b'   43 |   void set_fault_factors(const std::array<double, kNumThrusters> & f);\n'}
+[9.222491] (auv_control) StderrLine: {'line': b'      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n'}
+[9.320070] (-) TimerEvent: {}
+[9.365859] (auv_control) StderrLine: {'line': b'In file included from /usr/include/eigen3/Eigen/Core:164,\n'}
+[9.366104] (auv_control) StderrLine: {'line': b'                 from /usr/include/eigen3/Eigen/Dense:1,\n'}
+[9.366259] (auv_control) StderrLine: {'line': b'                 from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/auv_params.hpp:18,\n'}
+[9.366392] (auv_control) StderrLine: {'line': b'                 from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:16:\n'}
+[9.366517] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/GeneralProduct.h: In instantiation of \xe2\x80\x98const Eigen::Product<Derived, OtherDerived> Eigen::MatrixBase<Derived>::operator*(const Eigen::MatrixBase<OtherDerived>&) const [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 4, 6>]\xe2\x80\x99:\n'}
+[9.366646] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:88:38:   required from here\n'}
+[9.366786] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:419:3: error: static assertion failed: INVALID_MATRIX_PRODUCT\n'}
+[9.366920] (auv_control) StderrLine: {'line': b'  419 |   EIGEN_STATIC_ASSERT(ProductIsValid || SameSizes, INVALID_MATRIX_PRODUCT)\n'}
+[9.367056] (auv_control) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~\n'}
+[9.367196] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:419:3: note: \xe2\x80\x98(false || false)\xe2\x80\x99 evaluates to false\n'}
+[9.420186] (-) TimerEvent: {}
+[9.473692] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h: In instantiation of \xe2\x80\x98void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 6, 1>; Src = Eigen::Matrix<double, 4, 1>; Func = Eigen::internal::assign_op<double, double>]\xe2\x80\x99:\n'}
+[9.473947] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from \xe2\x80\x98Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 6, 1>]\xe2\x80\x99\n'}
+[9.474095] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from \xe2\x80\x98Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 6, 1>]\xe2\x80\x99\n'}
+[9.474235] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from \xe2\x80\x98Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; _Scalar = double; int _Rows = 6; int _Cols = 1; int _Options = 0; int _MaxRows = 6; int _MaxCols = 1]\xe2\x80\x99\n'}
+[9.474360] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:45:53:   required from here\n'}
+[9.474481] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: error: static assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES\n'}
+[9.474596] (auv_control) StderrLine: {'line': b'  887 |   EIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE(ActualDstTypeCleaned,Src)\n'}
+[9.474710] (auv_control) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[9.474822] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: note: \xe2\x80\x98(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 6, 1> >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 4, 1> >::ret) == 0)) || ((((((int)Eigen::Matrix<double, 6, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 6, 1>::RowsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime))) && (((((int)Eigen::Matrix<double, 6, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 6, 1>::ColsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime)))))\xe2\x80\x99 evaluates to false\n'}
+[9.520281] (-) TimerEvent: {}
+[9.542640] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/GeneralProduct.h: In instantiation of \xe2\x80\x98const Eigen::Product<Derived, OtherDerived, 1> Eigen::MatrixBase<Derived>::lazyProduct(const Eigen::MatrixBase<OtherDerived>&) const [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 4, 6>]\xe2\x80\x99:\n'}
+[9.542882] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:402:50:   required from \xe2\x80\x98static void Eigen::internal::generic_product_impl<Lhs, Rhs, Eigen::DenseShape, Eigen::DenseShape, 3>::evalTo(Dst&, const Lhs&, const Rhs&) [with Dst = Eigen::Matrix<double, 4, 1>; Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>]\xe2\x80\x99\n'}
+[9.543035] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:148:43:   required from \xe2\x80\x98static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Matrix<double, 4, 1>; Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>; int Options = 0; Scalar = double; Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::SrcXprType = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>]\xe2\x80\x99\n'}
+[9.543231] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:890:49:   required from \xe2\x80\x98void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 4, 1>; Src = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Func = Eigen::internal::assign_op<double, double>]\xe2\x80\x99\n'}
+[9.543379] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from \xe2\x80\x98Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, 4, 1>]\xe2\x80\x99\n'}
+[9.543524] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from \xe2\x80\x98Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, 4, 1>]\xe2\x80\x99\n'}
+[9.543656] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from \xe2\x80\x98Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; _Scalar = double; int _Rows = 4; int _Cols = 1; int _Options = 0; int _MaxRows = 4; int _MaxCols = 1]\xe2\x80\x99\n'}
+[9.543788] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:90:40:   required from here\n'}
+[9.543913] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:458:3: error: static assertion failed: INVALID_MATRIX_PRODUCT\n'}
+[9.544039] (auv_control) StderrLine: {'line': b'  458 |   EIGEN_STATIC_ASSERT(ProductIsValid || SameSizes, INVALID_MATRIX_PRODUCT)\n'}
+[9.544171] (auv_control) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~\n'}
+[9.544308] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:458:3: note: \xe2\x80\x98(false || false)\xe2\x80\x99 evaluates to false\n'}
+[9.620378] (-) TimerEvent: {}
+[9.627941] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h: In instantiation of \xe2\x80\x98Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::CwiseBinaryOp(const Lhs&, const Rhs&, const BinaryOp&) [with BinaryOp = Eigen::internal::scalar_product_op<double, double>; LhsType = const Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >; RhsType = const Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>; Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >; Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::Rhs = Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>]\xe2\x80\x99:\n'}
+[9.628255] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/plugins/MatrixCwiseBinaryOps.h:25:10:   required from \xe2\x80\x98const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<typename Eigen::internal::traits<T>::Scalar, typename Eigen::internal::traits<OtherDerived>::Scalar>, const Derived, const OtherDerived> Eigen::MatrixBase<Derived>::cwiseProduct(const Eigen::MatrixBase<OtherDerived>&) const [with OtherDerived = Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>; Derived = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >; typename Eigen::internal::traits<OtherDerived>::Scalar = double; typename Eigen::internal::traits<T>::Scalar = double]\xe2\x80\x99\n'}
+[9.628445] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:618:52:   required from \xe2\x80\x98const CoeffReturnType Eigen::internal::product_evaluator<Eigen::Product<Lhs, Rhs, 1>, ProductTag, Eigen::DenseShape, Eigen::DenseShape>::coeff(Eigen::Index) const [with Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>; int ProductTag = 3; typename Eigen::internal::traits<typename Eigen::Product<Lhs, Rhs, 1>::Rhs>::Scalar = double; typename Eigen::Product<Lhs, Rhs, 1>::Rhs = Eigen::Matrix<double, 4, 1>; typename Eigen::internal::traits<typename Eigen::Product<Lhs, Rhs, 1>::Lhs>::Scalar = double; typename Eigen::Product<Lhs, Rhs, 1>::Lhs = Eigen::Matrix<double, 4, 6>; Eigen::internal::product_evaluator<Eigen::Product<Lhs, Rhs, 1>, ProductTag, Eigen::DenseShape, Eigen::DenseShape>::CoeffReturnType = double; Eigen::Index = long int]\xe2\x80\x99\n'}
+[9.628611] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:660:61:   required from \xe2\x80\x98void Eigen::internal::generic_dense_assignment_kernel<DstEvaluatorTypeT, SrcEvaluatorTypeT, Functor, Version>::assignCoeff(Eigen::Index) [with DstEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, -1, 1> >; SrcEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 1> >; Functor = Eigen::internal::assign_op<double, double>; int Version = 0; Eigen::Index = long int]\xe2\x80\x99\n'}
+[9.628905] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:411:25:   required from \xe2\x80\x98static void Eigen::internal::unaligned_dense_assignment_loop<false>::run(Kernel&, Eigen::Index, Eigen::Index) [with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, -1, 1> >, Eigen::internal::evaluator<Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 1> >, Eigen::internal::assign_op<double, double>, 0>; Eigen::Index = long int]\xe2\x80\x99\n'}
+[9.629054] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:439:43:   required from \xe2\x80\x98static void Eigen::internal::dense_assignment_loop<Kernel, 3, 0>::run(Kernel&) [with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, -1, 1> >, Eigen::internal::evaluator<Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 1> >, Eigen::internal::assign_op<double, double>, 0>]\xe2\x80\x99\n'}
+[9.629219] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:785:37:   [ skipping 4 instantiation contexts, use -ftemplate-backtrace-limit=0 to disable ]\n'}
+[9.629364] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:148:43:   required from \xe2\x80\x98static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Matrix<double, -1, 1>; Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>; int Options = 0; Scalar = double; Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::SrcXprType = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>]\xe2\x80\x99\n'}
+[9.629527] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:890:49:   required from \xe2\x80\x98void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, -1, 1>; Src = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Func = Eigen::internal::assign_op<double, double>]\xe2\x80\x99\n'}
+[9.629678] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from \xe2\x80\x98Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, -1, 1>]\xe2\x80\x99\n'}
+[9.629816] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from \xe2\x80\x98Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, -1, 1>]\xe2\x80\x99\n'}
+[9.629955] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from \xe2\x80\x98Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; _Scalar = double; int _Rows = -1; int _Cols = 1; int _Options = 0; int _MaxRows = -1; int _MaxCols = 1]\xe2\x80\x99\n'}
+[9.630109] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:94:14:   required from here\n'}
+[9.630264] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:115:7: error: static assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES\n'}
+[9.630398] (auv_control) StderrLine: {'line': b'  115 |       EIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE(Lhs, Rhs)\n'}
+[9.630527] (auv_control) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[9.630655] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:115:7: note: \xe2\x80\x98(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> > >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true> >::ret) == 0)) || ((((((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::RowsAtCompileTime) == ((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::RowsAtCompileTime))) && (((((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::ColsAtCompileTime) == ((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::ColsAtCompileTime)))))\xe2\x80\x99 evaluates to false\n'}
+[9.702637] (auv_control) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/test_allocator.dir/build.make:76: CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o] Error 1\n'}
+[9.702966] (auv_control) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:697: CMakeFiles/test_allocator.dir/all] Error 2\n'}
+[9.703048] (auv_control) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[9.720492] (-) TimerEvent: {}
+[9.820704] (-) TimerEvent: {}
+[9.920902] (-) TimerEvent: {}
+[10.021107] (-) TimerEvent: {}
+[10.121292] (-) TimerEvent: {}
+[10.221474] (-) TimerEvent: {}
+[10.321679] (-) TimerEvent: {}
+[10.421918] (-) TimerEvent: {}
+[10.522131] (-) TimerEvent: {}
+[10.622314] (-) TimerEvent: {}
+[10.722510] (-) TimerEvent: {}
+[10.822699] (-) TimerEvent: {}
+[10.922861] (-) TimerEvent: {}
+[11.023051] (-) TimerEvent: {}
+[11.123234] (-) TimerEvent: {}
+[11.223391] (-) TimerEvent: {}
+[11.323594] (-) TimerEvent: {}
+[11.423787] (-) TimerEvent: {}
+[11.523994] (-) TimerEvent: {}
+[11.624162] (-) TimerEvent: {}
+[11.724336] (-) TimerEvent: {}
+[11.824502] (-) TimerEvent: {}
+[11.924717] (-) TimerEvent: {}
+[12.024908] (-) TimerEvent: {}
+[12.125112] (-) TimerEvent: {}
+[12.225275] (-) TimerEvent: {}
+[12.325429] (-) TimerEvent: {}
+[12.425622] (-) TimerEvent: {}
+[12.525780] (-) TimerEvent: {}
+[12.625976] (-) TimerEvent: {}
+[12.726229] (-) TimerEvent: {}
+[12.826388] (-) TimerEvent: {}
+[12.926607] (-) TimerEvent: {}
+[13.026807] (-) TimerEvent: {}
+[13.126997] (-) TimerEvent: {}
+[13.227233] (-) TimerEvent: {}
+[13.327397] (-) TimerEvent: {}
+[13.427604] (-) TimerEvent: {}
+[13.527805] (-) TimerEvent: {}
+[13.628036] (-) TimerEvent: {}
+[13.728227] (-) TimerEvent: {}
+[13.828393] (-) TimerEvent: {}
+[13.928587] (-) TimerEvent: {}
+[14.028799] (-) TimerEvent: {}
+[14.129002] (-) TimerEvent: {}
+[14.229198] (-) TimerEvent: {}
+[14.329384] (-) TimerEvent: {}
+[14.429570] (-) TimerEvent: {}
+[14.529869] (-) TimerEvent: {}
+[14.630045] (-) TimerEvent: {}
+[14.730194] (-) TimerEvent: {}
+[14.830384] (-) TimerEvent: {}
+[14.930561] (-) TimerEvent: {}
+[15.030740] (-) TimerEvent: {}
+[15.130921] (-) TimerEvent: {}
+[15.231130] (-) TimerEvent: {}
+[15.331374] (-) TimerEvent: {}
+[15.431531] (-) TimerEvent: {}
+[15.531698] (-) TimerEvent: {}
+[15.631932] (-) TimerEvent: {}
+[15.732129] (-) TimerEvent: {}
+[15.832312] (-) TimerEvent: {}
+[15.932472] (-) TimerEvent: {}
+[16.032664] (-) TimerEvent: {}
+[16.132867] (-) TimerEvent: {}
+[16.233037] (-) TimerEvent: {}
+[16.333286] (-) TimerEvent: {}
+[16.433573] (-) TimerEvent: {}
+[16.533776] (-) TimerEvent: {}
+[16.633972] (-) TimerEvent: {}
+[16.734182] (-) TimerEvent: {}
+[16.834348] (-) TimerEvent: {}
+[16.934554] (-) TimerEvent: {}
+[17.034745] (-) TimerEvent: {}
+[17.134940] (-) TimerEvent: {}
+[17.235133] (-) TimerEvent: {}
+[17.335311] (-) TimerEvent: {}
+[17.435506] (-) TimerEvent: {}
+[17.535704] (-) TimerEvent: {}
+[17.635928] (-) TimerEvent: {}
+[17.736160] (-) TimerEvent: {}
+[17.836374] (-) TimerEvent: {}
+[17.936562] (-) TimerEvent: {}
+[18.036738] (-) TimerEvent: {}
+[18.136925] (-) TimerEvent: {}
+[18.237098] (-) TimerEvent: {}
+[18.337288] (-) TimerEvent: {}
+[18.437483] (-) TimerEvent: {}
+[18.537686] (-) TimerEvent: {}
+[18.637887] (-) TimerEvent: {}
+[18.738072] (-) TimerEvent: {}
+[18.838196] (-) TimerEvent: {}
+[18.938365] (-) TimerEvent: {}
+[19.038548] (-) TimerEvent: {}
+[19.138718] (-) TimerEvent: {}
+[19.238887] (-) TimerEvent: {}
+[19.339067] (-) TimerEvent: {}
+[19.439195] (-) TimerEvent: {}
+[19.539373] (-) TimerEvent: {}
+[19.639541] (-) TimerEvent: {}
+[19.739707] (-) TimerEvent: {}
+[19.839876] (-) TimerEvent: {}
+[19.940052] (-) TimerEvent: {}
+[20.040204] (-) TimerEvent: {}
+[20.140357] (-) TimerEvent: {}
+[20.240517] (-) TimerEvent: {}
+[20.340724] (-) TimerEvent: {}
+[20.440900] (-) TimerEvent: {}
+[20.541082] (-) TimerEvent: {}
+[20.641233] (-) TimerEvent: {}
+[20.741416] (-) TimerEvent: {}
+[20.841586] (-) TimerEvent: {}
+[20.941755] (-) TimerEvent: {}
+[21.041924] (-) TimerEvent: {}
+[21.142090] (-) TimerEvent: {}
+[21.242277] (-) TimerEvent: {}
+[21.342445] (-) TimerEvent: {}
+[21.442614] (-) TimerEvent: {}
+[21.542781] (-) TimerEvent: {}
+[21.642947] (-) TimerEvent: {}
+[21.743128] (-) TimerEvent: {}
+[21.843307] (-) TimerEvent: {}
+[21.943487] (-) TimerEvent: {}
+[22.043687] (-) TimerEvent: {}
+[22.143854] (-) TimerEvent: {}
+[22.244032] (-) TimerEvent: {}
+[22.344228] (-) TimerEvent: {}
+[22.444424] (-) TimerEvent: {}
+[22.544621] (-) TimerEvent: {}
+[22.644790] (-) TimerEvent: {}
+[22.744961] (-) TimerEvent: {}
+[22.845127] (-) TimerEvent: {}
+[22.945303] (-) TimerEvent: {}
+[23.045528] (-) TimerEvent: {}
+[23.145708] (-) TimerEvent: {}
+[23.245897] (-) TimerEvent: {}
+[23.346068] (-) TimerEvent: {}
+[23.446208] (-) TimerEvent: {}
+[23.546374] (-) TimerEvent: {}
+[23.646598] (-) TimerEvent: {}
+[23.746785] (-) TimerEvent: {}
+[23.846953] (-) TimerEvent: {}
+[23.947177] (-) TimerEvent: {}
+[24.047343] (-) TimerEvent: {}
+[24.147561] (-) TimerEvent: {}
+[24.247722] (-) TimerEvent: {}
+[24.347927] (-) TimerEvent: {}
+[24.448126] (-) TimerEvent: {}
+[24.548304] (-) TimerEvent: {}
+[24.648501] (-) TimerEvent: {}
+[24.748701] (-) TimerEvent: {}
+[24.848897] (-) TimerEvent: {}
+[24.949057] (-) TimerEvent: {}
+[25.049187] (-) TimerEvent: {}
+[25.059695] (auv_control) StdoutLine: {'line': b'[ 97%] Linking CXX executable auv_controller_node\n'}
+[25.149282] (-) TimerEvent: {}
+[25.249482] (-) TimerEvent: {}
+[25.349765] (-) TimerEvent: {}
+[25.450036] (-) TimerEvent: {}
+[25.550297] (-) TimerEvent: {}
+[25.650521] (-) TimerEvent: {}
+[25.750724] (-) TimerEvent: {}
+[25.850913] (-) TimerEvent: {}
+[25.951104] (-) TimerEvent: {}
+[26.051316] (-) TimerEvent: {}
+[26.090689] (auv_control) StdoutLine: {'line': b'[ 97%] Built target auv_controller_node\n'}
+[26.091806] (auv_control) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[26.094443] (auv_control) CommandEnded: {'returncode': 2}
+[26.109154] (auv_control) JobEnded: {'identifier': 'auv_control', 'rc': 2}
+[26.119609] (-) EventReactorShutdown: {}

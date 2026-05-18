@@ -1,0 +1,14 @@
+[0.000000] (-) TimerEvent: {}
+[0.000152] (auv_control) JobQueued: {'identifier': 'auv_control', 'dependencies': OrderedDict()}
+[0.000218] (auv_description) JobQueued: {'identifier': 'auv_description', 'dependencies': OrderedDict()}
+[0.000268] (auv_dashboard) JobQueued: {'identifier': 'auv_dashboard', 'dependencies': OrderedDict([('auv_control', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control')])}
+[0.000304] (auv_gazebo) JobQueued: {'identifier': 'auv_gazebo', 'dependencies': OrderedDict([('auv_description', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description')])}
+[0.000320] (auv_bringup) JobQueued: {'identifier': 'auv_bringup', 'dependencies': OrderedDict([('auv_control', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control'), ('auv_description', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description'), ('auv_gazebo', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo')])}
+[0.000350] (auv_control) JobStarted: {'identifier': 'auv_control'}
+[0.017618] (auv_control) JobEnded: {'identifier': 'auv_control', 'rc': 1}
+[0.019089] (auv_description) JobStarted: {'identifier': 'auv_description'}
+[0.026674] (auv_description) JobEnded: {'identifier': 'auv_description', 'rc': 1}
+[0.037371] (auv_dashboard) JobSkipped: {'identifier': 'auv_dashboard'}
+[0.037452] (auv_gazebo) JobSkipped: {'identifier': 'auv_gazebo'}
+[0.037468] (auv_bringup) JobSkipped: {'identifier': 'auv_bringup'}
+[0.037481] (-) EventReactorShutdown: {}

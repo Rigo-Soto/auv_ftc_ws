@@ -1,0 +1,97 @@
+[0.012s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
+[0.087s] [  2%] Built target auv_control__cpp
+[0.087s] [  4%] Built target auv_control__rs
+[0.087s] [ 12%] Built target auv_control__rosidl_generator_c
+[0.094s] [ 14%] Building CXX object CMakeFiles/auv_control_core.dir/src/ts_fuzzy.cpp.o
+[0.095s] [ 17%] Building CXX object CMakeFiles/auv_control_core.dir/src/thrust_allocator.cpp.o
+[0.102s] [ 21%] Built target reference_generator_node
+[0.110s] [ 21%] Built target ament_cmake_python_copy_auv_control
+[0.127s] [ 29%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[0.137s] [ 36%] Built target auv_control__rosidl_typesupport_cpp
+[0.138s] [ 43%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[0.153s] [ 51%] Built target auv_control__rosidl_typesupport_introspection_c
+[0.153s] [ 58%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[0.157s] [ 65%] Built target auv_control__rosidl_typesupport_c
+[0.184s] [ 65%] Built target auv_control
+[0.215s] [ 68%] Built target auv_control__py
+[0.250s] [ 73%] Built target auv_control__rosidl_generator_py
+[0.293s] [ 78%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[0.293s] [ 82%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[0.297s] [ 87%] Built target auv_control__rosidl_typesupport_c__pyext
+[0.651s] running egg_info
+[0.652s] writing auv_control.egg-info/PKG-INFO
+[0.652s] writing dependency_links to auv_control.egg-info/dependency_links.txt
+[0.652s] writing top-level names to auv_control.egg-info/top_level.txt
+[0.657s] reading manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.658s] writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.699s] [ 87%] Built target ament_cmake_python_build_auv_control_egg
+[7.440s] [ 90%] Linking CXX shared library libauv_control_core.so
+[7.696s] [ 90%] Built target auv_control_core
+[7.718s] Consolidate compiler generated dependencies of target auv_controller_node
+[7.723s] [ 92%] Building CXX object CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o
+[7.735s] [ 95%] Building CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o
+[9.221s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp: In function ‘void run(const string&, const std::array<double, 4>&, double, double)’:
+[9.221s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:39:27: error: cannot convert ‘const std::array<double, 4>’ to ‘const std::array<double, 6>&’
+[9.221s]    39 |   alloc.set_fault_factors(faults);
+[9.221s]       |                           ^~~~~~
+[9.221s]       |                           |
+[9.222s]       |                           const std::array<double, 4>
+[9.222s] In file included from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:18:
+[9.222s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/thrust_allocator.hpp:43:68: note:   initializing argument 1 of ‘void auv_control::ThrustAllocator::set_fault_factors(const std::array<double, 6>&)’
+[9.222s]    43 |   void set_fault_factors(const std::array<double, kNumThrusters> & f);
+[9.222s]       |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+[9.366s] In file included from /usr/include/eigen3/Eigen/Core:164,
+[9.366s]                  from /usr/include/eigen3/Eigen/Dense:1,
+[9.366s]                  from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/auv_params.hpp:18,
+[9.366s]                  from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:16:
+[9.366s] /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h: In instantiation of ‘const Eigen::Product<Derived, OtherDerived> Eigen::MatrixBase<Derived>::operator*(const Eigen::MatrixBase<OtherDerived>&) const [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 4, 6>]’:
+[9.366s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:88:38:   required from here
+[9.366s] /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:419:3: error: static assertion failed: INVALID_MATRIX_PRODUCT
+[9.367s]   419 |   EIGEN_STATIC_ASSERT(ProductIsValid || SameSizes, INVALID_MATRIX_PRODUCT)
+[9.367s]       |   ^~~~~~~~~~~~~~~~~~~
+[9.367s] /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:419:3: note: ‘(false || false)’ evaluates to false
+[9.473s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h: In instantiation of ‘void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 6, 1>; Src = Eigen::Matrix<double, 4, 1>; Func = Eigen::internal::assign_op<double, double>]’:
+[9.474s] /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from ‘Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 6, 1>]’
+[9.474s] /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 6, 1>]’
+[9.474s] /usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from ‘Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; _Scalar = double; int _Rows = 6; int _Cols = 1; int _Options = 0; int _MaxRows = 6; int _MaxCols = 1]’
+[9.474s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:45:53:   required from here
+[9.474s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: error: static assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES
+[9.474s]   887 |   EIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE(ActualDstTypeCleaned,Src)
+[9.474s]       |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[9.475s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: note: ‘(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 6, 1> >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 4, 1> >::ret) == 0)) || ((((((int)Eigen::Matrix<double, 6, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 6, 1>::RowsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime))) && (((((int)Eigen::Matrix<double, 6, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 6, 1>::ColsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime)))))’ evaluates to false
+[9.542s] /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h: In instantiation of ‘const Eigen::Product<Derived, OtherDerived, 1> Eigen::MatrixBase<Derived>::lazyProduct(const Eigen::MatrixBase<OtherDerived>&) const [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 4, 6>]’:
+[9.543s] /usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:402:50:   required from ‘static void Eigen::internal::generic_product_impl<Lhs, Rhs, Eigen::DenseShape, Eigen::DenseShape, 3>::evalTo(Dst&, const Lhs&, const Rhs&) [with Dst = Eigen::Matrix<double, 4, 1>; Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>]’
+[9.543s] /usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:148:43:   required from ‘static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Matrix<double, 4, 1>; Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>; int Options = 0; Scalar = double; Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::SrcXprType = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>]’
+[9.543s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:890:49:   required from ‘void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 4, 1>; Src = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Func = Eigen::internal::assign_op<double, double>]’
+[9.543s] /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from ‘Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, 4, 1>]’
+[9.543s] /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, 4, 1>]’
+[9.543s] /usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from ‘Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; _Scalar = double; int _Rows = 4; int _Cols = 1; int _Options = 0; int _MaxRows = 4; int _MaxCols = 1]’
+[9.543s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:90:40:   required from here
+[9.544s] /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:458:3: error: static assertion failed: INVALID_MATRIX_PRODUCT
+[9.544s]   458 |   EIGEN_STATIC_ASSERT(ProductIsValid || SameSizes, INVALID_MATRIX_PRODUCT)
+[9.544s]       |   ^~~~~~~~~~~~~~~~~~~
+[9.544s] /usr/include/eigen3/Eigen/src/Core/GeneralProduct.h:458:3: note: ‘(false || false)’ evaluates to false
+[9.628s] /usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h: In instantiation of ‘Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::CwiseBinaryOp(const Lhs&, const Rhs&, const BinaryOp&) [with BinaryOp = Eigen::internal::scalar_product_op<double, double>; LhsType = const Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >; RhsType = const Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>; Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::Lhs = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >; Eigen::CwiseBinaryOp<BinaryOp, Lhs, Rhs>::Rhs = Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>]’:
+[9.628s] /usr/include/eigen3/Eigen/src/plugins/MatrixCwiseBinaryOps.h:25:10:   required from ‘const Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<typename Eigen::internal::traits<T>::Scalar, typename Eigen::internal::traits<OtherDerived>::Scalar>, const Derived, const OtherDerived> Eigen::MatrixBase<Derived>::cwiseProduct(const Eigen::MatrixBase<OtherDerived>&) const [with OtherDerived = Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>; Derived = Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >; typename Eigen::internal::traits<OtherDerived>::Scalar = double; typename Eigen::internal::traits<T>::Scalar = double]’
+[9.628s] /usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:618:52:   required from ‘const CoeffReturnType Eigen::internal::product_evaluator<Eigen::Product<Lhs, Rhs, 1>, ProductTag, Eigen::DenseShape, Eigen::DenseShape>::coeff(Eigen::Index) const [with Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>; int ProductTag = 3; typename Eigen::internal::traits<typename Eigen::Product<Lhs, Rhs, 1>::Rhs>::Scalar = double; typename Eigen::Product<Lhs, Rhs, 1>::Rhs = Eigen::Matrix<double, 4, 1>; typename Eigen::internal::traits<typename Eigen::Product<Lhs, Rhs, 1>::Lhs>::Scalar = double; typename Eigen::Product<Lhs, Rhs, 1>::Lhs = Eigen::Matrix<double, 4, 6>; Eigen::internal::product_evaluator<Eigen::Product<Lhs, Rhs, 1>, ProductTag, Eigen::DenseShape, Eigen::DenseShape>::CoeffReturnType = double; Eigen::Index = long int]’
+[9.628s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:660:61:   required from ‘void Eigen::internal::generic_dense_assignment_kernel<DstEvaluatorTypeT, SrcEvaluatorTypeT, Functor, Version>::assignCoeff(Eigen::Index) [with DstEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Matrix<double, -1, 1> >; SrcEvaluatorTypeT = Eigen::internal::evaluator<Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 1> >; Functor = Eigen::internal::assign_op<double, double>; int Version = 0; Eigen::Index = long int]’
+[9.629s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:411:25:   required from ‘static void Eigen::internal::unaligned_dense_assignment_loop<false>::run(Kernel&, Eigen::Index, Eigen::Index) [with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, -1, 1> >, Eigen::internal::evaluator<Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 1> >, Eigen::internal::assign_op<double, double>, 0>; Eigen::Index = long int]’
+[9.629s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:439:43:   required from ‘static void Eigen::internal::dense_assignment_loop<Kernel, 3, 0>::run(Kernel&) [with Kernel = Eigen::internal::generic_dense_assignment_kernel<Eigen::internal::evaluator<Eigen::Matrix<double, -1, 1> >, Eigen::internal::evaluator<Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 1> >, Eigen::internal::assign_op<double, double>, 0>]’
+[9.629s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:785:37:   [ skipping 4 instantiation contexts, use -ftemplate-backtrace-limit=0 to disable ]
+[9.629s] /usr/include/eigen3/Eigen/src/Core/ProductEvaluators.h:148:43:   required from ‘static void Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::run(DstXprType&, const SrcXprType&, const Eigen::internal::assign_op<Scalar, Scalar>&) [with DstXprType = Eigen::Matrix<double, -1, 1>; Lhs = Eigen::Matrix<double, 4, 6>; Rhs = Eigen::Matrix<double, 4, 1>; int Options = 0; Scalar = double; Eigen::internal::Assignment<DstXprType, Eigen::Product<Lhs, Rhs, Options>, Eigen::internal::assign_op<Scalar, Scalar>, Eigen::internal::Dense2Dense, typename Eigen::internal::enable_if<((Options == Eigen::DefaultProduct) || (Options == Eigen::AliasFreeProduct))>::type>::SrcXprType = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>]’
+[9.629s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:890:49:   required from ‘void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, -1, 1>; Src = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Func = Eigen::internal::assign_op<double, double>]’
+[9.629s] /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from ‘Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, -1, 1>]’
+[9.629s] /usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; Derived = Eigen::Matrix<double, -1, 1>]’
+[9.630s] /usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from ‘Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Product<Eigen::Matrix<double, 4, 6>, Eigen::Matrix<double, 4, 1>, 0>; _Scalar = double; int _Rows = -1; int _Cols = 1; int _Options = 0; int _MaxRows = -1; int _MaxCols = 1]’
+[9.630s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/test_allocator.cpp:94:14:   required from here
+[9.630s] /usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:115:7: error: static assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES
+[9.630s]   115 |       EIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE(Lhs, Rhs)
+[9.630s]       |       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[9.630s] /usr/include/eigen3/Eigen/src/Core/CwiseBinaryOp.h:115:7: note: ‘(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> > >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true> >::ret) == 0)) || ((((((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::RowsAtCompileTime) == ((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::RowsAtCompileTime))) && (((((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Transpose<const Eigen::Block<const Eigen::Matrix<double, 4, 6>, 1, 6, false> >::ColsAtCompileTime) == ((int)Eigen::Block<const Eigen::Matrix<double, 4, 1>, 4, 1, true>::ColsAtCompileTime)))))’ evaluates to false
+[9.702s] gmake[2]: *** [CMakeFiles/test_allocator.dir/build.make:76: CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o] Error 1
+[9.703s] gmake[1]: *** [CMakeFiles/Makefile2:697: CMakeFiles/test_allocator.dir/all] Error 2
+[9.703s] gmake[1]: *** Waiting for unfinished jobs....
+[25.059s] [ 97%] Linking CXX executable auv_controller_node
+[26.090s] [ 97%] Built target auv_controller_node
+[26.091s] gmake: *** [Makefile:146: all] Error 2
+[26.094s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8

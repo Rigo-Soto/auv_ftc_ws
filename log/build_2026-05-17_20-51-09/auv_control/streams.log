@@ -1,0 +1,200 @@
+[0.017s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
+[0.073s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.090s] [  4%] [32mBuilding CXX object CMakeFiles/auv_control_core.dir/src/thrust_allocator.cpp.o[0m
+[0.090s] [  7%] [32mBuilding CXX object CMakeFiles/auv_control_core.dir/src/ts_fuzzy.cpp.o[0m
+[0.091s] [  9%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.091s] [ 12%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[0.098s] [ 14%] [32mBuilding CXX object CMakeFiles/reference_generator_node.dir/src/reference_generator_node.cpp.o[0m
+[0.112s] [ 14%] Built target ament_cmake_python_symlink_auv_control
+[0.722s] [ 14%] Built target auv_control__rs
+[0.734s] running egg_info
+[0.735s] creating auv_control.egg-info
+[0.736s] writing auv_control.egg-info/PKG-INFO
+[0.736s] writing dependency_links to auv_control.egg-info/dependency_links.txt
+[0.737s] writing top-level names to auv_control.egg-info/top_level.txt
+[0.739s] writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.748s] reading manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.748s] writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.803s] [ 14%] Built target ament_cmake_python_build_auv_control_egg
+[0.830s] [ 17%] [32mBuilding C object CMakeFiles/auv_control__rosidl_generator_c.dir/rosidl_generator_c/auv_control/srv/detail/inject_fault__functions.c.o[0m
+[0.860s] [ 17%] Built target auv_control__cpp
+[0.879s] [ 19%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.879s] [ 21%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.890s] [ 24%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.951s] [ 26%] [32m[1mLinking C shared library libauv_control__rosidl_generator_c.so[0m
+[1.030s] [ 26%] Built target auv_control__rosidl_generator_c
+[1.055s] [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.060s] [ 31%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.477s] [ 34%] [32mBuilding CXX object CMakeFiles/auv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/auv_control/srv/inject_fault__type_support.cpp.o[0m
+[1.573s] [ 36%] [32mBuilding CXX object CMakeFiles/auv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/auv_control/srv/detail/inject_fault__type_support.cpp.o[0m
+[1.773s] [ 39%] [32mBuilding CXX object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_control/srv/detail/dds_fastrtps/inject_fault__type_support.cpp.o[0m
+[1.905s] [ 41%] [32mBuilding CXX object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/auv_control/srv/detail/inject_fault__type_support_c.cpp.o[0m
+[1.979s] [ 43%] [32mBuilding C object CMakeFiles/auv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/auv_control/srv/detail/inject_fault__type_support.c.o[0m
+[2.132s] [ 46%] [32m[1mLinking C shared library libauv_control__rosidl_typesupport_introspection_c.so[0m
+[2.202s] [ 48%] [32m[1mLinking CXX shared library libauv_control__rosidl_typesupport_cpp.so[0m
+[2.277s] [ 48%] Built target auv_control__rosidl_typesupport_introspection_c
+[2.309s] [ 51%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[2.316s] [ 51%] Built target auv_control__rosidl_typesupport_cpp
+[2.473s] [ 53%] [32m[1mLinking CXX shared library libauv_control__rosidl_typesupport_introspection_cpp.so[0m
+[2.615s] [ 53%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[2.713s] [ 56%] [32m[1mLinking CXX shared library libauv_control__rosidl_typesupport_fastrtps_c.so[0m
+[2.733s] [ 58%] [32m[1mLinking CXX shared library libauv_control__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.915s] [ 58%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[2.926s] [ 58%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[2.937s] [ 60%] [32mBuilding CXX object CMakeFiles/auv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/auv_control/srv/inject_fault__type_support.cpp.o[0m
+[2.981s] [ 63%] [32m[1mLinking CXX shared library libauv_control__rosidl_typesupport_c.so[0m
+[3.052s] [ 63%] Built target auv_control__rosidl_typesupport_c
+[3.086s] [ 63%] Built target auv_control
+[3.110s] [ 65%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.717s] [ 65%] Built target auv_control__py
+[3.739s] [ 68%] [32mBuilding C object CMakeFiles/auv_control__rosidl_generator_py.dir/rosidl_generator_py/auv_control/srv/_inject_fault_s.c.o[0m
+[3.913s] [ 70%] [32m[1mLinking C shared library rosidl_generator_py/auv_control/libauv_control__rosidl_generator_py.so[0m
+[3.967s] [ 70%] Built target auv_control__rosidl_generator_py
+[3.994s] [ 73%] [32mBuilding C object CMakeFiles/auv_control__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.995s] [ 75%] [32mBuilding C object CMakeFiles/auv_control__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_c.c.o[0m
+[3.998s] [ 78%] [32mBuilding C object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.128s] [ 80%] [32m[1mLinking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.189s] [ 82%] [32m[1mLinking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.190s] [ 82%] Built target auv_control__rosidl_typesupport_c__pyext
+[4.197s] [ 85%] [32m[1mLinking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[4.245s] [ 85%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[4.257s] [ 85%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[6.984s] [ 87%] [32m[1mLinking CXX executable reference_generator_node[0m
+[7.251s] [ 87%] Built target reference_generator_node
+[8.678s] [ 90%] [32m[1mLinking CXX shared library libauv_control_core.so[0m
+[8.973s] [ 90%] Built target auv_control_core
+[9.013s] [ 95%] [32mBuilding CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o[0m
+[9.013s] [ 95%] [32mBuilding CXX object CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o[0m
+[10.713s] [ 97%] [32m[1mLinking CXX executable test_allocator[0m
+[10.855s] [ 97%] Built target test_allocator
+[23.966s] [100%] [32m[1mLinking CXX executable auv_controller_node[0m
+[25.093s] [100%] Built target auv_controller_node
+[25.110s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
+[25.115s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control
+[25.123s] -- Install configuration: ""
+[25.124s] -- Execute custom install script
+[25.125s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/rosidl_interfaces/auv_control
+[25.139s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_generator_c__visibility_control.h
+[25.153s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__functions.h
+[25.162s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__struct.h
+[25.172s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__type_support.h
+[25.181s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/inject_fault.h
+[25.193s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/library_path.sh
+[25.206s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/library_path.dsv
+[25.217s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[25.229s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_fastrtps_c.h
+[25.244s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_generator_cpp__visibility_control.hpp
+[25.257s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__builder.hpp
+[25.266s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__struct.hpp
+[25.276s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__traits.hpp
+[25.287s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__type_support.hpp
+[25.301s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/inject_fault.hpp
+[25.319s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[25.331s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_fastrtps_cpp.hpp
+[25.351s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[25.360s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_introspection_c.h
+[25.371s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_control/srv/detail/inject_fault__rosidl_typesupport_introspection_cpp.hpp
+[25.382s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/pythonpath.sh
+[25.391s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/pythonpath.dsv
+[25.402s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/PKG-INFO
+[25.419s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/SOURCES.txt
+[25.431s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/dependency_links.txt
+[25.442s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control-0.1.0-py3.10.egg-info/top_level.txt
+[25.452s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/__init__.py
+[25.463s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/_auv_control_s.ep.rosidl_typesupport_c.c
+[25.477s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/_auv_control_s.ep.rosidl_typesupport_fastrtps_c.c
+[25.489s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/_auv_control_s.ep.rosidl_typesupport_introspection_c.c
+[25.498s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[25.509s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[25.520s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[25.531s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/libauv_control__rosidl_generator_py.so
+[25.545s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/__init__.py
+[25.558s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/_inject_fault.py
+[25.570s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/_inject_fault_s.c
+[25.587s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[25.588s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[25.588s] -- Up-to-date symlink: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[25.589s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/rust_packages/auv_control
+[25.599s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/Cargo.toml
+[25.610s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/build.rs
+[25.620s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/lib.rs
+[25.632s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/srv.rs
+[25.647s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/rust/src/srv/rmw.rs
+[25.656s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault.idl
+[25.666s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault.srv
+[25.678s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault_Request.msg
+[25.688s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/srv/InjectFault_Response.msg
+[25.706s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control_core.so
+[25.717s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/auv_controller_node
+[25.727s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/reference_generator_node
+[25.740s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/test_allocator
+[25.752s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/auv_params.hpp
+[25.762s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/thrust_allocator.hpp
+[25.774s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/include/auv_control/ts_fuzzy.hpp
+[25.787s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/launch/controller.launch.py
+[25.796s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/config/controller.yaml
+[25.808s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/config/controller_rexrov.yaml
+[25.818s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/inject_fault_cli.py
+[25.829s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/scenario_runner.py
+[25.843s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/auv_control/plot_from_bag.py
+[25.854s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/package_run_dependencies/auv_control
+[25.864s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/parent_prefix_path/auv_control
+[25.875s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/ament_prefix_path.sh
+[25.885s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/ament_prefix_path.dsv
+[25.894s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/path.sh
+[25.904s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/environment/path.dsv
+[25.915s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.bash
+[25.924s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.sh
+[25.939s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.zsh
+[25.952s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/local_setup.dsv
+[25.961s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/package.dsv
+[25.974s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/ament_index/resource_index/packages/auv_control
+[25.986s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/rosidl_cmake-extras.cmake
+[25.995s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[26.004s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[26.016s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_libraries-extras.cmake
+[26.025s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/ament_cmake_export_targets-extras.cmake
+[26.039s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[26.052s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[26.061s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_controlConfig.cmake
+[26.073s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_controlConfig-version.cmake
+[26.085s] -- Symlinking: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/package.xml
+[26.095s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_generator_c.so
+[26.095s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_generator_c.so" to ""
+[26.095s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_fastrtps_c.so
+[26.095s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_fastrtps_c.so" to ""
+[26.096s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_fastrtps_cpp.so
+[26.096s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_fastrtps_cpp.so" to ""
+[26.096s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_introspection_c.so
+[26.097s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_introspection_c.so" to ""
+[26.097s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_c.so
+[26.097s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_c.so" to ""
+[26.097s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_introspection_cpp.so
+[26.098s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_introspection_cpp.so" to ""
+[26.098s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_cpp.so
+[26.099s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_typesupport_cpp.so" to ""
+[26.153s] Listing '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control'...
+[26.153s] Compiling '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/__init__.py'...
+[26.153s] Listing '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv'...
+[26.153s] Compiling '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/__init__.py'...
+[26.153s] Compiling '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages/auv_control/srv/_inject_fault.py'...
+[26.158s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_generator_py.so
+[26.158s] -- Set runtime path of "/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib/libauv_control__rosidl_generator_py.so" to ""
+[26.158s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_cExport.cmake
+[26.158s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_cExport-noconfig.cmake
+[26.159s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cExport.cmake
+[26.160s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[26.160s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_cppExport.cmake
+[26.160s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cppExport.cmake
+[26.160s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[26.161s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cExport.cmake
+[26.161s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[26.161s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cExport.cmake
+[26.161s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cExport-noconfig.cmake
+[26.162s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cppExport.cmake
+[26.162s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[26.162s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cppExport.cmake
+[26.163s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/auv_control__rosidl_typesupport_cppExport-noconfig.cmake
+[26.163s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_pyExport.cmake
+[26.163s] -- Installing: /home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/share/auv_control/cmake/export_auv_control__rosidl_generator_pyExport-noconfig.cmake
+[26.167s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control

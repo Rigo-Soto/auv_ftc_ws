@@ -1,0 +1,9 @@
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/uninstall.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/auv_bringup_uninstall.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/test.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/edit_cache.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/rebuild_cache.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/list_install_components.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/install.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/install/local.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_bringup/CMakeFiles/install/strip.dir

@@ -1,0 +1,28 @@
+[  7%] Built target auv_control__rosidl_generator_c
+[ 14%] Built target auv_control__rs
+[ 17%] Built target auv_control_core
+[ 19%] Built target auv_control__cpp
+[ 24%] Built target reference_generator_node
+[ 24%] Built target ament_cmake_python_copy_auv_control
+[ 31%] Built target auv_control__rosidl_typesupport_introspection_c
+[ 39%] Built target auv_control__rosidl_typesupport_c
+[ 46%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[ 51%] Built target test_allocator
+[ 58%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[ 65%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[ 73%] Built target auv_control__rosidl_typesupport_cpp
+[35m[1mConsolidate compiler generated dependencies of target auv_controller_node[0m
+[ 73%] Built target auv_control
+[ 75%] [32mBuilding CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o[0m
+[ 78%] Built target auv_control__py
+[ 82%] Built target auv_control__rosidl_generator_py
+[ 87%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[ 92%] Built target auv_control__rosidl_typesupport_c__pyext
+[ 97%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+running egg_info
+writing auv_control.egg-info/PKG-INFO
+writing dependency_links to auv_control.egg-info/dependency_links.txt
+writing top-level names to auv_control.egg-info/top_level.txt
+reading manifest file 'auv_control.egg-info/SOURCES.txt'
+writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[ 97%] Built target ament_cmake_python_build_auv_control_egg

@@ -1,0 +1,51 @@
+[0.014s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
+[0.070s] Consolidate compiler generated dependencies of target auv_control__rosidl_generator_c
+[0.074s] Consolidate compiler generated dependencies of target reference_generator_node
+[0.078s] Consolidate compiler generated dependencies of target auv_control_core
+[0.088s] [  2%] Built target auv_control__rs
+[0.092s] [  4%] Built target auv_control__cpp
+[0.097s] [ 12%] Built target auv_control__rosidl_generator_c
+[0.097s] [ 17%] Built target reference_generator_node
+[0.103s] [ 17%] Built target ament_cmake_python_copy_auv_control
+[0.112s] [ 24%] Built target auv_control_core
+[0.120s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_cpp
+[0.124s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_cpp
+[0.125s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_c
+[0.131s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_cpp
+[0.135s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_c
+[0.136s] Consolidate compiler generated dependencies of target test_allocator
+[0.137s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_c
+[0.145s] [ 31%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[0.151s] [ 39%] Built target auv_control__rosidl_typesupport_c
+[0.154s] [ 46%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[0.157s] [ 53%] Built target auv_control__rosidl_typesupport_cpp
+[0.160s] [ 60%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[0.166s] [ 65%] Built target test_allocator
+[0.168s] [ 73%] Built target auv_control__rosidl_typesupport_introspection_c
+[0.182s] Consolidate compiler generated dependencies of target auv_controller_node
+[0.207s] [ 75%] Building CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o
+[0.207s] [ 73%] Built target auv_control
+[0.243s] [ 78%] Built target auv_control__py
+[0.265s] Consolidate compiler generated dependencies of target auv_control__rosidl_generator_py
+[0.286s] [ 82%] Built target auv_control__rosidl_generator_py
+[0.311s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_c__pyext
+[0.311s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_c__pyext
+[0.312s] Consolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[0.333s] [ 92%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[0.333s] [ 92%] Built target auv_control__rosidl_typesupport_c__pyext
+[0.338s] [ 97%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[0.634s] running egg_info
+[0.635s] writing auv_control.egg-info/PKG-INFO
+[0.635s] writing dependency_links to auv_control.egg-info/dependency_links.txt
+[0.636s] writing top-level names to auv_control.egg-info/top_level.txt
+[0.640s] reading manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.641s] writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.678s] [ 97%] Built target ament_cmake_python_build_auv_control_egg
+[0.792s] /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:41:10: fatal error: auv_control/fault_estimator.hpp: No such file or directory
+[0.792s]    41 | #include "auv_control/fault_estimator.hpp"   // MEJORA 1
+[0.793s]       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[0.793s] compilation terminated.
+[0.799s] gmake[2]: *** [CMakeFiles/auv_controller_node.dir/build.make:76: CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o] Error 1
+[0.799s] gmake[1]: *** [CMakeFiles/Makefile2:645: CMakeFiles/auv_controller_node.dir/all] Error 2
+[0.799s] gmake: *** [Makefile:146: all] Error 2
+[0.802s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8

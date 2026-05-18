@@ -34,27 +34,33 @@ static Gain make_gain(double ku, double kw, double kq, double kr) {
   K(1, 2) = kw;       // u2 tracks heave error
   K(2, 3) = kq;       // u3 tracks pitch-rate error
   K(3, 4) = kr;       // u4 tracks yaw-rate error
-  // Small cross-coupling terms (empirical; keep asymptotic stability per
-  // Section 2.2 by keeping Ai+Bi*Kj Hurwitz-dominant on the diagonal).
-  K(3, 1) = -0.10 * kr;   // yaw responds mildly to sway
+  K(3, 1) = 0.0;
   return K;
 }
 
 TSFuzzyController::TSFuzzyController() {
-  //                       ku    kw    kq    kr     (units: N per m/s or N*m per rad/s)
-  K_[0] = make_gain( 18.0, 20.0, 3.0, 10.0);   // Rule 1: theta1=0.5, theta2=-0.1
-  K_[1] = make_gain( 18.0, 20.0, 3.0,  8.0);   // Rule 2: theta1=0.5, theta2= 0.0
-  K_[2] = make_gain( 18.0, 20.0, 3.0, 10.0);   // Rule 3: theta1=0.5, theta2= 0.1
-  K_[3] = make_gain( 22.0, 20.0, 4.0,  9.0);   // Rule 4: theta1=1.0, theta2=-0.1
-  K_[4] = make_gain( 22.0, 20.0, 4.0,  7.0);   // Rule 5: theta1=1.0, theta2= 0.0
-  K_[5] = make_gain( 22.0, 20.0, 4.0,  9.0);   // Rule 6: theta1=1.0, theta2= 0.1
+  K_[0] = make_gain( 50.0, 35.0, 5.0, 5.0);   
+  K_[1] = make_gain( 50.0, 35.0, 5.0, 4.0);  
+  K_[2] = make_gain( 50.0, 35.0, 5.0, 5.0);  
+  K_[3] = make_gain( 55.0, 35.0, 6.0, 5.0);   
+  K_[4] = make_gain( 55.0, 35.0, 6.0, 4.0); 
+  K_[5] = make_gain( 55.0, 35.0, 6.0, 5.0);  
+  // Small integral gains
+  Ki_.setZero();
+  Ki_(0, 0) = 1.2;   
+  Ki_(1, 2) = 0.9;  
+  Ki_(3, 4) = 0.5; 
+}
+
+void TSFuzzyController::set_fault_factors(const std::array<double, kNumThrusters> & f) {
+  fault_ = f;
 }
 
 // ---------------------------------------------------------------------------
 //  compute() — Eq. (13)
 // ---------------------------------------------------------------------------
-ControlVec TSFuzzyController::compute(const StateVec & x,
-                                      const StateVec & x_ref) const {
+WrenchVec TSFuzzyController::compute(const StateVec & x,
+                                     const StateVec & x_ref) const {
   const double th1 = x(0);   // theta1 = surge speed u
   const double th2 = x(4);   // theta2 = yaw rate r
 
@@ -80,15 +86,31 @@ ControlVec TSFuzzyController::compute(const StateVec & x,
   if (denom < 1e-9) denom = 1.0;          // numerical floor
 
   // Defuzzify: weighted sum of state-feedback contributions.
-  ControlVec u = ControlVec::Zero();
+  WrenchVec u = WrenchVec::Zero();
   const StateVec e = x - x_ref;
+
   for (std::size_t j = 0; j < 6; ++j) {
     mu_[j] = omega[j] / denom;
-    // State feedback is NEGATIVE of (K * error) — push the state toward
-    // the reference (Lyapunov proof in Section 2.2 assumed u = K x with
-    // K chosen so that A+BK is Hurwitz; equivalently -K on the error).
-    u.noalias() -= mu_[j] * K_[j] * e;
+
+    WrenchVec u_prop = -K_[j] * e;
+
+    WrenchVec u_int  = -Ki_ * error_integral_;
+
+    u.noalias() += mu_[j] * (u_prop + u_int);
   }
+
+  bool saturated = false;
+  for (int i = 0; i < 4; ++i) {
+    if (std::abs(u(i)) > 60.0) { saturated = true; break; }
+  }
+
+  if (!saturated) {
+    error_integral_ += e * dt_;
+    for (int i = 0; i < 5; ++i) {
+      error_integral_(i) = std::clamp(error_integral_(i), -2.0, 2.0);
+    }
+  }
+
   return u;
 }
 

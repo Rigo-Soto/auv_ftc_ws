@@ -1,0 +1,9 @@
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/uninstall.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/auv_dashboard_uninstall.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/test.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/edit_cache.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/rebuild_cache.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/list_install_components.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/install.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/install/local.dir
+/home/rigosoto/Desktop/auv_ftc_ws/build/auv_dashboard/CMakeFiles/install/strip.dir

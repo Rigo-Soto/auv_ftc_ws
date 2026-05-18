@@ -1,0 +1,17 @@
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/launch/dashboard.launch.py
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/web/dashboard.html
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/ament_index/resource_index/package_run_dependencies/auv_dashboard
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/ament_index/resource_index/parent_prefix_path/auv_dashboard
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/environment/ament_prefix_path.sh
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/environment/ament_prefix_path.dsv
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/environment/path.sh
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/environment/path.dsv
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/local_setup.bash
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/local_setup.sh
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/local_setup.zsh
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/local_setup.dsv
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/package.dsv
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/ament_index/resource_index/packages/auv_dashboard
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/cmake/auv_dashboardConfig.cmake
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/cmake/auv_dashboardConfig-version.cmake
+/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard/share/auv_dashboard/package.xml

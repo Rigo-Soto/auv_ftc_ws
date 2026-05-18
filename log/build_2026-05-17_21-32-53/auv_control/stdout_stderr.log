@@ -1,0 +1,224 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_components: 16.0.18 (/opt/ros/humble/share/rclcpp_components/cmake)
+-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Found PythonExtra: .so  
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control
+[  2%] Generating C code for ROS interfaces
+[  4%] Generating C++ code for ROS interfaces
+[  7%] Generating Rust code for ROS interfaces
+[  9%] Building CXX object CMakeFiles/reference_generator_node.dir/src/reference_generator_node.cpp.o
+[ 12%] Building CXX object CMakeFiles/auv_control_core.dir/src/ts_fuzzy.cpp.o
+[ 14%] Building CXX object CMakeFiles/auv_control_core.dir/src/thrust_allocator.cpp.o
+[ 14%] Built target ament_cmake_python_copy_auv_control
+running egg_info
+creating auv_control.egg-info
+writing auv_control.egg-info/PKG-INFO
+writing dependency_links to auv_control.egg-info/dependency_links.txt
+writing top-level names to auv_control.egg-info/top_level.txt
+writing manifest file 'auv_control.egg-info/SOURCES.txt'
+reading manifest file 'auv_control.egg-info/SOURCES.txt'
+[ 14%] Built target auv_control__rs
+writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[ 17%] Building C object CMakeFiles/auv_control__rosidl_generator_c.dir/rosidl_generator_c/auv_control/srv/detail/inject_fault__functions.c.o
+[ 17%] Built target ament_cmake_python_build_auv_control_egg
+[ 17%] Built target auv_control__cpp
+[ 19%] Generating C++ type support for eProsima Fast-RTPS
+[ 21%] Generating C++ introspection for ROS interfaces
+[ 24%] Generating C++ type support dispatch for ROS interfaces
+[ 26%] Linking C shared library libauv_control__rosidl_generator_c.so
+[ 26%] Built target auv_control__rosidl_generator_c
+[ 29%] Generating C introspection for ROS interfaces
+[ 31%] Generating C type support for eProsima Fast-RTPS
+[ 34%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/auv_control/srv/inject_fault__type_support.cpp.o
+[ 36%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_control/srv/detail/dds_fastrtps/inject_fault__type_support.cpp.o
+[ 39%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/auv_control/srv/detail/inject_fault__type_support.cpp.o
+[ 41%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/auv_control/srv/detail/inject_fault__type_support_c.cpp.o
+[ 43%] Building C object CMakeFiles/auv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/auv_control/srv/detail/inject_fault__type_support.c.o
+[ 46%] Linking C shared library libauv_control__rosidl_typesupport_introspection_c.so
+[ 48%] Linking CXX shared library libauv_control__rosidl_typesupport_cpp.so
+[ 48%] Built target auv_control__rosidl_typesupport_introspection_c
+[ 51%] Generating C type support dispatch for ROS interfaces
+[ 51%] Built target auv_control__rosidl_typesupport_cpp
+[ 53%] Linking CXX shared library libauv_control__rosidl_typesupport_fastrtps_cpp.so
+[ 56%] Linking CXX shared library libauv_control__rosidl_typesupport_introspection_cpp.so
+[ 56%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[ 56%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[ 58%] Linking CXX shared library libauv_control__rosidl_typesupport_fastrtps_c.so
+[ 60%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/auv_control/srv/inject_fault__type_support.cpp.o
+[ 63%] Linking CXX shared library libauv_control__rosidl_typesupport_c.so
+[ 63%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[ 63%] Built target auv_control__rosidl_typesupport_c
+[ 63%] Built target auv_control
+[ 65%] Generating Python code for ROS interfaces
+[ 65%] Built target auv_control__py
+[ 68%] Building C object CMakeFiles/auv_control__rosidl_generator_py.dir/rosidl_generator_py/auv_control/srv/_inject_fault_s.c.o
+[ 70%] Linking C shared library rosidl_generator_py/auv_control/libauv_control__rosidl_generator_py.so
+[ 70%] Built target auv_control__rosidl_generator_py
+[ 73%] Building C object CMakeFiles/auv_control__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_c.c.o
+[ 78%] Building C object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 78%] Building C object CMakeFiles/auv_control__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 80%] Linking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[ 82%] Linking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[ 85%] Linking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[ 85%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[ 85%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[ 85%] Built target auv_control__rosidl_typesupport_c__pyext
+[ 87%] Linking CXX executable reference_generator_node
+[ 87%] Built target reference_generator_node
+[ 90%] Linking CXX shared library libauv_control_core.so
+[ 90%] Built target auv_control_core
+[ 95%] Building CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o
+[ 95%] Building CXX object CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o
+[ 97%] Linking CXX executable test_allocator
+[ 97%] Built target test_allocator
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:22: error: ‘kNumThrusters’ was not declared in this scope
+  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};
+      |                      ^~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:35: error: template argument 2 is invalid
+  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};
+      |                                   ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:530:25: error: ‘kNumThrusters’ was not declared in this scope
+  530 |   std::array<FaultRamp, kNumThrusters> ramps_{};
+      |                         ^~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:530:38: error: template argument 2 is invalid
+  530 |   std::array<FaultRamp, kNumThrusters> ramps_{};
+      |                                      ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:77: error: cannot convert ‘<brace-enclosed initializer list>’ to ‘int’ in initialization
+  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};
+      |                                                                             ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In constructor ‘auv_control::AUVController::AUVController()’:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:93:12: error: ‘class auv_control::TSFuzzyController’ has no member named ‘set_dt’
+   93 |     fuzzy_.set_dt(1.0 / std::max(rate_hz, 1.0));
+      |            ^~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function ‘void auv_control::AUVController::onInjectFault(std::shared_ptr<auv_control::srv::InjectFault_Request_<std::allocator<void> > >, std::shared_ptr<auv_control::srv::InjectFault_Response_<std::allocator<void> > >)’:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:213:24: error: ‘kNumThrusters’ was not declared in this scope
+  213 |     if (id < 1 || id > kNumThrusters) {
+      |                        ^~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:220:24: error: invalid types ‘int[int]’ for array subscript
+  220 |     r.f_start  = fault_[r.idx];
+      |                        ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:225:11: error: invalid types ‘int[int]’ for array subscript
+  225 |     ramps_[r.idx] = r;
+      |           ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function ‘void auv_control::AUVController::step()’:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:240:34: error: cannot convert ‘int’ to ‘const std::array<double, 4>&’
+  240 |     allocator_.set_fault_factors(fault_);
+      |                                  ^~~~~~
+      |                                  |
+      |                                  int
+In file included from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:50:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/thrust_allocator.hpp:43:56: note:   initializing argument 1 of ‘void auv_control::ThrustAllocator::set_fault_factors(const std::array<double, 4>&)’
+   43 |   void set_fault_factors(const std::array<double, 4> & f);
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:241:12: error: ‘class auv_control::TSFuzzyController’ has no member named ‘set_fault_factors’
+  241 |     fuzzy_.set_fault_factors(fault_);
+      |            ^~~~~~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:35: error: invalid types ‘int[int]’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                   ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:46: error: invalid types ‘int[int]’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                              ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:57: error: invalid types ‘int[int]’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                                         ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:68: error: invalid types ‘int[int]’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                                                    ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:79: error: invalid types ‘int[int]’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                                                               ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:90: error: invalid types ‘int[int]’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                                                                          ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:15: error: no matching function for call to ‘auv_control::AUVController::publishVec(rclcpp::Publisher<std_msgs::msg::Float64MultiArray_<std::allocator<void> > >::SharedPtr&, <brace-enclosed initializer list>)’
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |     ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:500:8: note: candidate: ‘template<class PubT> void auv_control::AUVController::publishVec(PubT&, std::vector<double, std::allocator<double> >)’
+  500 |   void publishVec(PubT & pub, std::vector<double> v) {
+      |        ^~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:500:8: note:   template argument deduction/substitution failed:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:15: note:   cannot convert ‘{<expression error>, <expression error>, <expression error>, <expression error>, <expression error>, <expression error>}’ (type ‘<brace-enclosed initializer list>’) to type ‘std::vector<double, std::allocator<double> >’
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |     ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function ‘void auv_control::AUVController::updateReferenceFromTrajectory()’:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:377:14: error: ‘class auv_control::TSFuzzyController’ has no member named ‘reset_integral’
+  377 |       fuzzy_.reset_integral();
+      |              ^~~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function ‘void auv_control::AUVController::updateFaults()’:
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:485:25: error: ‘kNumThrusters’ was not declared in this scope
+  485 |     for (int i = 0; i < kNumThrusters; ++i) {
+      |                         ^~~~~~~~~~~~~
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:486:24: error: invalid types ‘int[int]’ for array subscript
+  486 |       auto & r = ramps_[i];
+      |                        ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:489:15: error: invalid types ‘int[int]’ for array subscript
+  489 |         fault_[i] = r.f_target;
+      |               ^
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:493:15: error: invalid types ‘int[int]’ for array subscript
+  493 |         fault_[i] = r.f_start + s * (r.f_target - r.f_start);
+      |               ^
+In file included from /usr/include/eigen3/Eigen/Core:164,
+                 from /usr/include/eigen3/Eigen/Dense:1,
+                 from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/auv_params.hpp:29,
+                 from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:48:
+/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h: In instantiation of ‘void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 5, 1>; Src = Eigen::Matrix<double, 4, 1>; Func = Eigen::internal::assign_op<double, double>]’:
+/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from ‘Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 5, 1>]’
+/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from ‘Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 5, 1>]’
+/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from ‘Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; _Scalar = double; int _Rows = 5; int _Cols = 1; int _Options = 0; int _MaxRows = 5; int _MaxCols = 1]’
+/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:247:59:   required from here
+/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: error: static assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES
+  887 |   EIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE(ActualDstTypeCleaned,Src)
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: note: ‘(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 5, 1> >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 4, 1> >::ret) == 0)) || ((((((int)Eigen::Matrix<double, 5, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 5, 1>::RowsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime))) && (((((int)Eigen::Matrix<double, 5, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 5, 1>::ColsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime)))))’ evaluates to false
+gmake[2]: *** [CMakeFiles/auv_controller_node.dir/build.make:76: CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:645: CMakeFiles/auv_controller_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

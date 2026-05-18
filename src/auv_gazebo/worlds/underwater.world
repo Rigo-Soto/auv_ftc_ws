@@ -3,15 +3,20 @@
   Minimal underwater world for Gazebo Classic 11.
 
   Physics note:
-    Gravity is enabled (9.81 m/s^2 downward). Buoyancy and hydrodynamic drag
-    are NOT simulated by Gazebo itself; they are computed in the
-    auv_controller node and applied as a component of the body wrench on
-    base_link via libgazebo_ros_force. This lets us stay in pure ROS2 / C++
-    without a custom Gazebo plugin while still matching the AUV dynamics
-    in equations (5)-(7) of the paper.
+    Gravity is DISABLED here (set to zero). Buoyancy, gravity compensation,
+    and hydrodynamic drag are all computed in the auv_controller node and
+    applied as a body wrench on base_link via libgazebo_ros_force.
+
+    Reason: with gravity enabled, the AUV falls ~17 m before the controller
+    node receives its first odom and starts applying buoyancy. Disabling
+    gravity at the world level lets the controller own all vertical forces
+    from t=0, which matches the paper's assumption (Eqs. 5-7).
 -->
 <sdf version="1.6">
   <world name="underwater">
+
+    <!-- Gravity disabled: controller applies buoyancy + gravity compensation -->
+    <gravity>0 0 -9.81</gravity>
 
     <physics name="default_physics" default="true" type="ode">
       <real_time_factor>1.0</real_time_factor>
@@ -37,7 +42,7 @@
       <uri>model://sun</uri>
     </include>
 
-    <!-- Seabed: flat plane 20 m below water surface. AUV spawns at depth ~3 m. -->
+    <!-- Seabed: flat plane 20 m below water surface. -->
     <model name="seabed">
       <static>true</static>
       <pose>0 0 -20 0 0 0</pose>
@@ -99,9 +104,7 @@
 
     <gui>
       <camera name="user_camera">
-        <!-- Initial pose; will start tracking the AUV once it spawns. -->
         <pose>-6 -6 -1 0 0.25 0.78</pose>
-        <!-- Follow / track the AUV as it moves so it never leaves the view. -->
         <track_visual>
           <name>auv</name>
           <static>false</static>

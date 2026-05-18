@@ -1,12 +1,8 @@
-# Launch Gazebo Classic 11 with the underwater world and spawn the AUV.
-# Supports model selection via the `model` launch argument:
-#     model:=torpedo   small torpedo AUV (default, fast, ~25 kg)
-#     model:=rexrov    RexROV-based ROV (1862 kg, RexROV STL mesh)
 import os
 from ament_index_python.packages import get_package_share_directory
 from launch import LaunchDescription
 from launch.actions import (DeclareLaunchArgument, IncludeLaunchDescription,
-                            OpaqueFunction, SetEnvironmentVariable)
+                            OpaqueFunction, SetEnvironmentVariable, TimerAction)
 from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command, LaunchConfiguration
 from launch_ros.actions import Node
@@ -18,21 +14,7 @@ def _launch_setup(context, *args, **kwargs):
     pkg_auv_desc   = get_package_share_directory('auv_description')
     pkg_auv_gazebo = get_package_share_directory('auv_gazebo')
 
-    # Gazebo Classic resolves mesh URIs of the form
-    #   package://<pkg>/...   -> passed through by spawn_entity.py
-    #   model://<name>/...    -> search GAZEBO_MODEL_PATH for <name>/
-    # We prepend the install share/ so the mesh under
-    # install/auv_description/share/auv_description/meshes is reachable.
-    #
-    # NOTE: we deliberately do NOT set GAZEBO_RESOURCE_PATH here — touching
-    # that variable from launch_ros reliably clobbers the Gazebo setup that
-    # makes /usr/share/gazebo-11 available, producing the errors:
-    #   [Err] [RTShaderSystem.cc:480] Unable to find shader lib
-    #   [Err] [RenderEngine.cc:197] Failed to initialize scene
-    #   gzclient: ... Assertion `px != 0\' failed
-    # GAZEBO_MODEL_PATH alone is sufficient for resolving mesh URIs.
     share_parent = os.path.dirname(pkg_auv_desc)
-
     world_file = os.path.join(pkg_auv_gazebo, 'worlds', 'underwater.world')
     model      = LaunchConfiguration('model').perform(context)
     if model == 'rexrov':
@@ -65,15 +47,21 @@ def _launch_setup(context, *args, **kwargs):
         parameters=[robot_description, {'use_sim_time': True}],
     )
 
-    spawner = Node(
-        package='gazebo_ros',
-        executable='spawn_entity.py',
-        arguments=[
-            '-topic', 'robot_description',
-            '-entity', 'auv',
-            '-x', x0, '-y', y0, '-z', z0,
-        ],
-        output='screen',
+    # Spawn AFTER controller is ready (controller starts at t=1s in bringup,
+    # spawn at t=5s gives 4 seconds for controller to be publishing wrench
+    # before gravity acts on the AUV).
+    spawner = TimerAction(
+        period=5.0,
+        actions=[Node(
+            package='gazebo_ros',
+            executable='spawn_entity.py',
+            arguments=[
+                '-topic', 'robot_description',
+                '-entity', 'auv',
+                '-x', x0, '-y', y0, '-z', z0,
+            ],
+            output='screen',
+        )],
     )
 
     existing = os.environ.get('GAZEBO_MODEL_PATH', '')
@@ -81,11 +69,10 @@ def _launch_setup(context, *args, **kwargs):
 
     print(f'[auv_gazebo] model={model}  xacro={xacro_file}  spawn z={z0}')
     print(f'[auv_gazebo] GAZEBO_MODEL_PATH += {share_parent}')
+    print(f'[auv_gazebo] AUV will spawn at t=5s (controller starts at t=1s)')
 
     return [
         SetEnvironmentVariable('GAZEBO_MODEL_PATH', new_model_path),
-        # Defensively disable Gazebo Fuel online lookups so slow/blocked
-        # networks can never stall the sim startup.
         SetEnvironmentVariable('IGN_FUEL_ENABLE_CACHING', '0'),
         gzserver, gzclient, rsp, spawner,
     ]

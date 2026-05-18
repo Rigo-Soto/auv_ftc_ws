@@ -1,0 +1,36 @@
+/auv/auv_controller:
+  ros__parameters:
+    control_rate_hz:    50.0
+    thrust_max:          50.0
+    thrust_min:         -50.0
+    buoyancy_force: 245.25
+    metacentric_height:   0.05
+
+    # Outer loop gains
+    kp_surge:             0.6
+    kp_heave:             1.5     # raised from 0.5 — needs authority to climb 16 m
+    ki_heave:             0.08    # integral to hold depth against buoyancy offset
+    kp_yaw:               1.2
+
+    cruise_speed:         0.6
+    waypoint_radius:      0.8
+
+    # NEW: yaw must be within this angle (radians) before surge is enabled.
+    # 0.5 rad ≈ 28 deg. Increase to 0.8 for sluggish vehicles, decrease to
+    # 0.3 for agile ones. Set to 3.14 to disable (always surge).
+    align_thresh_rad:     0.5
+
+    # Trajectory: hold | waypoints |  | figure8 | circle
+    trajectory:        "lawnmower"
+    traj_scale:           6.0
+    traj_depth:          -3.0
+
+reference_generator:
+  ros__parameters:
+    pattern:           "constant"
+    rate_hz:               5.0
+    u0:                    0.0
+    yaw_amplitude:         0.0
+    yaw_period_s:         60.0
+    heave_amp:             0.0
+    step_period_s:        40.0

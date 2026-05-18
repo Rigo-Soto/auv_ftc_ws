@@ -1,0 +1,131 @@
+[  2%] Built target auv_control__cpp
+[ 12%] Built target auv_control__rosidl_generator_c
+[ 12%] Built target auv_control__rs
+[ 19%] Built target ament_cmake_python_symlink_auv_control
+[ 19%] Built target auv_control_core
+[ 24%] Built target reference_generator_node
+[ 31%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[ 41%] Built target auv_control__rosidl_typesupport_cpp
+[ 46%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[ 53%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[ 60%] Built target auv_control__rosidl_typesupport_introspection_c
+[ 68%] Built target auv_control__rosidl_typesupport_c
+[ 73%] Built target test_allocator
+[35m[1mConsolidate compiler generated dependencies of target auv_controller_node[0m
+[ 73%] Built target auv_control
+[ 75%] [32mBuilding CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o[0m
+[ 78%] Built target auv_control__py
+[ 82%] Built target auv_control__rosidl_generator_py
+[ 87%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[ 92%] Built target auv_control__rosidl_typesupport_c__pyext
+[ 97%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+running egg_info
+writing auv_control.egg-info/PKG-INFO
+writing dependency_links to auv_control.egg-info/dependency_links.txt
+writing top-level names to auv_control.egg-info/top_level.txt
+reading manifest file 'auv_control.egg-info/SOURCES.txt'
+writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[ 97%] Built target ament_cmake_python_build_auv_control_egg
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:22:[m[K [01;31m[Kerror: [m[K‘[01m[KkNumThrusters[m[K’ was not declared in this scope
+  529 |   std::array<double, [01;31m[KkNumThrusters[m[K>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};
+      |                      [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:35:[m[K [01;31m[Kerror: [m[Ktemplate argument 2 is invalid
+  529 |   std::array<double, kNumThrusters[01;31m[K>[m[K    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};
+      |                                   [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:530:25:[m[K [01;31m[Kerror: [m[K‘[01m[KkNumThrusters[m[K’ was not declared in this scope
+  530 |   std::array<FaultRamp, [01;31m[KkNumThrusters[m[K> ramps_{};
+      |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:530:38:[m[K [01;31m[Kerror: [m[Ktemplate argument 2 is invalid
+  530 |   std::array<FaultRamp, kNumThrusters[01;31m[K>[m[K ramps_{};
+      |                                      [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:77:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[K<brace-enclosed initializer list>[m[K’ to ‘[01m[Kint[m[K’ in initialization
+  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}[01;31m[K}[m[K;
+      |                                                                             [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:[m[K In constructor ‘[01m[Kauv_control::AUVController::AUVController()[m[K’:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:93:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass auv_control::TSFuzzyController[m[K’ has no member named ‘[01m[Kset_dt[m[K’
+   93 |     fuzzy_.[01;31m[Kset_dt[m[K(1.0 / std::max(rate_hz, 1.0));
+      |            [01;31m[K^~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:[m[K In member function ‘[01m[Kvoid auv_control::AUVController::onInjectFault(std::shared_ptr<auv_control::srv::InjectFault_Request_<std::allocator<void> > >, std::shared_ptr<auv_control::srv::InjectFault_Response_<std::allocator<void> > >)[m[K’:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:213:24:[m[K [01;31m[Kerror: [m[K‘[01m[KkNumThrusters[m[K’ was not declared in this scope
+  213 |     if (id < 1 || id > [01;31m[KkNumThrusters[m[K) {
+      |                        [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:220:24:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  220 |     r.f_start  = fault_[01;31m[K[[m[Kr.idx];
+      |                        [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:225:11:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  225 |     ramps_[01;31m[K[[m[Kr.idx] = r;
+      |           [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:[m[K In member function ‘[01m[Kvoid auv_control::AUVController::step()[m[K’:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:240:34:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kint[m[K’ to ‘[01m[Kconst std::array<double, 4>&[m[K’
+  240 |     allocator_.set_fault_factors([01;31m[Kfault_[m[K);
+      |                                  [01;31m[K^~~~~~[m[K
+      |                                  [01;31m[K|[m[K
+      |                                  [01;31m[Kint[m[K
+In file included from [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:50[m[K:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/thrust_allocator.hpp:43:56:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kvoid auv_control::ThrustAllocator::set_fault_factors(const std::array<double, 4>&)[m[K’
+   43 |   void set_fault_factors([01;36m[Kconst std::array<double, 4> & f[m[K);
+      |                          [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:241:12:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass auv_control::TSFuzzyController[m[K’ has no member named ‘[01m[Kset_fault_factors[m[K’
+  241 |     fuzzy_.[01;31m[Kset_fault_factors[m[K(fault_);
+      |            [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:35:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[01;31m[K[[m[K0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                   [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:46:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[01;31m[K[[m[K1], fault_[2], fault_[3], fault_[4], fault_[5]});
+      |                                              [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:57:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[01;31m[K[[m[K2], fault_[3], fault_[4], fault_[5]});
+      |                                                         [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:68:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[01;31m[K[[m[K3], fault_[4], fault_[5]});
+      |                                                                    [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:79:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[01;31m[K[[m[K4], fault_[5]});
+      |                                                                               [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:90:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[01;31m[K[[m[K5]});
+      |                                                                                          [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:15:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kauv_control::AUVController::publishVec(rclcpp::Publisher<std_msgs::msg::Float64MultiArray_<std::allocator<void> > >::SharedPtr&, <brace-enclosed initializer list>)[m[K’
+  299 |     [01;31m[KpublishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]})[m[K;
+      |     [01;31m[K~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:500:8:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class PubT> void auv_control::AUVController::publishVec(PubT&, std::vector<double, std::allocator<double> >)[m[K’
+  500 |   void [01;36m[KpublishVec[m[K(PubT & pub, std::vector<double> v) {
+      |        [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:500:8:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:15:[m[K [01;36m[Knote: [m[K  cannot convert ‘[01m[K{<expression error>, <expression error>, <expression error>, <expression error>, <expression error>, <expression error>}[m[K’ (type ‘[01m[K<brace-enclosed initializer list>[m[K’) to type ‘[01m[Kstd::vector<double, std::allocator<double> >[m[K’
+  299 |     [01;36m[KpublishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]})[m[K;
+      |     [01;36m[K~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:[m[K In member function ‘[01m[Kvoid auv_control::AUVController::updateReferenceFromTrajectory()[m[K’:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:377:14:[m[K [01;31m[Kerror: [m[K‘[01m[Kclass auv_control::TSFuzzyController[m[K’ has no member named ‘[01m[Kreset_integral[m[K’
+  377 |       fuzzy_.[01;31m[Kreset_integral[m[K();
+      |              [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:[m[K In member function ‘[01m[Kvoid auv_control::AUVController::updateFaults()[m[K’:
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:485:25:[m[K [01;31m[Kerror: [m[K‘[01m[KkNumThrusters[m[K’ was not declared in this scope
+  485 |     for (int i = 0; i < [01;31m[KkNumThrusters[m[K; ++i) {
+      |                         [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:486:24:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  486 |       auto & r = ramps_[01;31m[K[[m[Ki];
+      |                        [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:489:15:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  489 |         fault_[01;31m[K[[m[Ki] = r.f_target;
+      |               [01;31m[K^[m[K
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:493:15:[m[K [01;31m[Kerror: [m[Kinvalid types ‘[01m[Kint[int][m[K’ for array subscript
+  493 |         fault_[01;31m[K[[m[Ki] = r.f_start + s * (r.f_target - r.f_start);
+      |               [01;31m[K^[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:164[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+                 from [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/auv_params.hpp:29[m[K,
+                 from [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:48[m[K:
+/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h: In instantiation of ‘[01m[Kvoid Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 5, 1>; Src = Eigen::Matrix<double, 4, 1>; Func = Eigen::internal::assign_op<double, double>][m[K’:
+[01m[K/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:[m[K   required from ‘[01m[KDerived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 5, 1>][m[K’
+[01m[K/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:[m[K   required from ‘[01m[KEigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 5, 1>][m[K’
+[01m[K/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:[m[K   required from ‘[01m[KEigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; _Scalar = double; int _Rows = 5; int _Cols = 1; int _Options = 0; int _MaxRows = 5; int _MaxCols = 1][m[K’
+[01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:247:59:[m[K   required from here
+[01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES
+  887 |   [01;31m[KEIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE[m[K(ActualDstTypeCleaned,Src)
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3:[m[K [01;36m[Knote: [m[K‘[01m[K(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 5, 1> >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 4, 1> >::ret) == 0)) || ((((((int)Eigen::Matrix<double, 5, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 5, 1>::RowsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime))) && (((((int)Eigen::Matrix<double, 5, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 5, 1>::ColsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime)))))[m[K’ evaluates to false
+gmake[2]: *** [CMakeFiles/auv_controller_node.dir/build.make:76: CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:645: CMakeFiles/auv_controller_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

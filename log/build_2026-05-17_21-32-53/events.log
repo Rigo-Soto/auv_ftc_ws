@@ -1,0 +1,467 @@
+[0.000000] (-) TimerEvent: {}
+[0.000326] (-) JobUnselected: {'identifier': 'auv_bringup'}
+[0.000469] (-) JobUnselected: {'identifier': 'auv_dashboard'}
+[0.000520] (-) JobUnselected: {'identifier': 'auv_description'}
+[0.000554] (-) JobUnselected: {'identifier': 'auv_gazebo'}
+[0.000595] (auv_control) JobQueued: {'identifier': 'auv_control', 'dependencies': OrderedDict()}
+[0.000633] (auv_control) JobStarted: {'identifier': 'auv_control'}
+[0.010619] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'cmake'}
+[0.011361] (auv_control) Command: {'cmd': ['/usr/bin/cmake', '/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control', '-DCMAKE_INSTALL_PREFIX=/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control'], 'cwd': '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', ''), ('USER', 'rigosoto'), ('LC_TIME', 'es_MX.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib:/home/rigosoto/microros_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rigosoto'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/rigosoto/Desktop/auv_ftc_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_MX.UTF-8'), ('SYSTEMD_EXEC_PID', '81186'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/rigosoto/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install:/home/rigosoto/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rigosoto'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rigosoto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/rigosoto/miniconda3/condabin:/home/rigosoto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/RIgoSoto:@/tmp/.ICE-unix/2088,unix/RIgoSoto:/tmp/.ICE-unix/2088'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_MX.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c992db78_47a6_48dd_8a12_dab9d9007188'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MAMBA_ROOT_PREFIX', '/home/rigosoto/miniforge3'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'es_MX.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BR42N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.671'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/rigosoto/miniconda3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/rigosoto/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_MX.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('LC_MEASUREMENT', 'es_MX.UTF-8'), ('_CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('MAMBA_EXE', '/home/rigosoto/miniforge3/bin/mamba'), ('LC_IDENTIFICATION', 'es_MX.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_MX.UTF-8'), ('CONDA_PREFIX', ''), ('LC_PAPER', 'es_MX.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble')]), 'shell': False}
+[0.078192] (auv_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099111] (-) TimerEvent: {}
+[0.146547] (auv_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.155275] (auv_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.199208] (-) TimerEvent: {}
+[0.235747] (auv_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.253119] (auv_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.253521] (auv_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.254267] (auv_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.259971] (auv_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.299305] (-) TimerEvent: {}
+[0.355466] (auv_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.373358] (auv_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.373801] (auv_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.374690] (auv_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.379925] (auv_control) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.399443] (-) TimerEvent: {}
+[0.499685] (-) TimerEvent: {}
+[0.576350] (auv_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.599785] (-) TimerEvent: {}
+[0.693105] (auv_control) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.699889] (-) TimerEvent: {}
+[0.752785] (auv_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.763961] (auv_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.780951] (auv_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.796319] (auv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.799942] (-) TimerEvent: {}
+[0.817062] (auv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.878647] (auv_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.882890] (auv_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.900037] (-) TimerEvent: {}
+[0.987278] (auv_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.000159] (-) TimerEvent: {}
+[1.024688] (auv_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.076155] (auv_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.088909] (auv_control) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.100256] (-) TimerEvent: {}
+[1.171827] (auv_control) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.172533] (auv_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.200360] (-) TimerEvent: {}
+[1.267130] (auv_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.268923] (auv_control) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.300483] (-) TimerEvent: {}
+[1.337311] (auv_control) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.18 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[1.372472] (auv_control) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.389783] (auv_control) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.400558] (-) TimerEvent: {}
+[1.413733] (auv_control) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.437145] (auv_control) StdoutLine: {'line': b'-- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)\n'}
+[1.443189] (auv_control) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[1.461523] (auv_control) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.463106] (auv_control) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[1.463259] (auv_control) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.500653] (-) TimerEvent: {}
+[1.559190] (auv_control) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.600759] (-) TimerEvent: {}
+[1.700961] (-) TimerEvent: {}
+[1.801196] (-) TimerEvent: {}
+[1.901422] (-) TimerEvent: {}
+[1.938039] (auv_control) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.001546] (-) TimerEvent: {}
+[2.101757] (-) TimerEvent: {}
+[2.201927] (-) TimerEvent: {}
+[2.302106] (-) TimerEvent: {}
+[2.402299] (-) TimerEvent: {}
+[2.404872] (auv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.502419] (-) TimerEvent: {}
+[2.582051] (auv_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.602537] (-) TimerEvent: {}
+[2.611156] (auv_control) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.613629] (auv_control) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.644810] (auv_control) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.645036] (auv_control) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.645157] (auv_control) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.645262] (auv_control) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.670582] (auv_control) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.702663] (-) TimerEvent: {}
+[2.802864] (-) TimerEvent: {}
+[2.854284] (auv_control) StdoutLine: {'line': b'-- Configuring done\n'}
+[2.902986] (-) TimerEvent: {}
+[2.921800] (auv_control) StdoutLine: {'line': b'-- Generating done\n'}
+[2.956351] (auv_control) StdoutLine: {'line': b'-- Build files have been written to: /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control\n'}
+[2.970815] (auv_control) CommandEnded: {'returncode': 0}
+[2.971805] (auv_control) JobProgress: {'identifier': 'auv_control', 'progress': 'build'}
+[2.973134] (auv_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', '--', '-j8', '-l8'], 'cwd': '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', ''), ('USER', 'rigosoto'), ('LC_TIME', 'es_MX.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/lib:/home/rigosoto/microros_ws/install/micro_ros_agent/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/rigosoto'), ('CONDA_SHLVL', '0'), ('OLDPWD', '/home/rigosoto/Desktop/auv_ftc_ws'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'es_MX.UTF-8'), ('SYSTEMD_EXEC_PID', '81186'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('_CONDA_ROOT', '/home/rigosoto/miniconda3'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install:/home/rigosoto/microros_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'rigosoto'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'rigosoto'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/rigosoto/miniconda3/condabin:/home/rigosoto/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/RIgoSoto:@/tmp/.ICE-unix/2088,unix/RIgoSoto:/tmp/.ICE-unix/2088'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'es_MX.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/c992db78_47a6_48dd_8a12_dab9d9007188'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('MAMBA_ROOT_PREFIX', '/home/rigosoto/miniforge3'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'es_MX.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.BR42N3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.671'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('XML_CATALOG_FILES', 'file:///home/rigosoto/miniconda3/etc/xml/catalog file:///etc/xml/catalog'), ('AMENT_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/rigosoto/miniconda3/bin/python'), ('SHELL', '/bin/bash'), ('LC_NAME', 'es_MX.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', ''), ('LC_MEASUREMENT', 'es_MX.UTF-8'), ('_CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('MAMBA_EXE', '/home/rigosoto/miniforge3/bin/mamba'), ('LC_IDENTIFICATION', 'es_MX.UTF-8'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/rigosoto/miniconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'es_MX.UTF-8'), ('CONDA_PREFIX', ''), ('LC_PAPER', 'es_MX.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/rigosoto/Desktop/auv_ftc_ws/install/auv_bringup:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_gazebo:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_dashboard:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_control:/home/rigosoto/Desktop/auv_ftc_ws/install/auv_description:/home/rigosoto/microros_ws/install/micro_ros_agent:/opt/ros/humble')]), 'shell': False}
+[3.003090] (-) TimerEvent: {}
+[3.030219] (auv_control) StdoutLine: {'line': b'[  2%] Generating C code for ROS interfaces\n'}
+[3.050555] (auv_control) StdoutLine: {'line': b'[  4%] Generating C++ code for ROS interfaces\n'}
+[3.053715] (auv_control) StdoutLine: {'line': b'[  7%] Generating Rust code for ROS interfaces\n'}
+[3.056420] (auv_control) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/reference_generator_node.dir/src/reference_generator_node.cpp.o\n'}
+[3.066409] (auv_control) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/auv_control_core.dir/src/ts_fuzzy.cpp.o\n'}
+[3.066693] (auv_control) StdoutLine: {'line': b'[ 14%] Building CXX object CMakeFiles/auv_control_core.dir/src/thrust_allocator.cpp.o\n'}
+[3.066853] (auv_control) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_copy_auv_control\n'}
+[3.103781] (-) TimerEvent: {}
+[3.204423] (-) TimerEvent: {}
+[3.304622] (-) TimerEvent: {}
+[3.404846] (-) TimerEvent: {}
+[3.506786] (-) TimerEvent: {}
+[3.607003] (-) TimerEvent: {}
+[3.707455] (-) TimerEvent: {}
+[3.807925] (-) TimerEvent: {}
+[3.910025] (-) TimerEvent: {}
+[3.946123] (auv_control) StdoutLine: {'line': b'running egg_info\n'}
+[3.947646] (auv_control) StdoutLine: {'line': b'creating auv_control.egg-info\n'}
+[3.947871] (auv_control) StdoutLine: {'line': b'writing auv_control.egg-info/PKG-INFO\n'}
+[3.948019] (auv_control) StdoutLine: {'line': b'writing dependency_links to auv_control.egg-info/dependency_links.txt\n'}
+[3.948156] (auv_control) StdoutLine: {'line': b'writing top-level names to auv_control.egg-info/top_level.txt\n'}
+[3.948338] (auv_control) StdoutLine: {'line': b"writing manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[3.954405] (auv_control) StdoutLine: {'line': b"reading manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[3.955689] (auv_control) StdoutLine: {'line': b'[ 14%] Built target auv_control__rs\n'}
+[3.956191] (auv_control) StdoutLine: {'line': b"writing manifest file 'auv_control.egg-info/SOURCES.txt'\n"}
+[4.010132] (-) TimerEvent: {}
+[4.015339] (auv_control) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/auv_control__rosidl_generator_c.dir/rosidl_generator_c/auv_control/srv/detail/inject_fault__functions.c.o\n'}
+[4.030487] (auv_control) StdoutLine: {'line': b'[ 17%] Built target ament_cmake_python_build_auv_control_egg\n'}
+[4.036557] (auv_control) StdoutLine: {'line': b'[ 17%] Built target auv_control__cpp\n'}
+[4.065083] (auv_control) StdoutLine: {'line': b'[ 19%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[4.072740] (auv_control) StdoutLine: {'line': b'[ 21%] Generating C++ introspection for ROS interfaces\n'}
+[4.076345] (auv_control) StdoutLine: {'line': b'[ 24%] Generating C++ type support dispatch for ROS interfaces\n'}
+[4.110826] (-) TimerEvent: {}
+[4.164804] (auv_control) StdoutLine: {'line': b'[ 26%] Linking C shared library libauv_control__rosidl_generator_c.so\n'}
+[4.211812] (-) TimerEvent: {}
+[4.269173] (auv_control) StdoutLine: {'line': b'[ 26%] Built target auv_control__rosidl_generator_c\n'}
+[4.303338] (auv_control) StdoutLine: {'line': b'[ 29%] Generating C introspection for ROS interfaces\n'}
+[4.311928] (-) TimerEvent: {}
+[4.319867] (auv_control) StdoutLine: {'line': b'[ 31%] Generating C type support for eProsima Fast-RTPS\n'}
+[4.412809] (-) TimerEvent: {}
+[4.513055] (-) TimerEvent: {}
+[4.613312] (-) TimerEvent: {}
+[4.713786] (-) TimerEvent: {}
+[4.816792] (-) TimerEvent: {}
+[4.901027] (auv_control) StdoutLine: {'line': b'[ 34%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/auv_control/srv/inject_fault__type_support.cpp.o\n'}
+[4.916899] (-) TimerEvent: {}
+[4.921985] (auv_control) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/auv_control/srv/detail/dds_fastrtps/inject_fault__type_support.cpp.o\n'}
+[4.954056] (auv_control) StdoutLine: {'line': b'[ 39%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/auv_control/srv/detail/inject_fault__type_support.cpp.o\n'}
+[5.017004] (-) TimerEvent: {}
+[5.117220] (-) TimerEvent: {}
+[5.217445] (-) TimerEvent: {}
+[5.317691] (-) TimerEvent: {}
+[5.420996] (-) TimerEvent: {}
+[5.455934] (auv_control) StdoutLine: {'line': b'[ 41%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/auv_control/srv/detail/inject_fault__type_support_c.cpp.o\n'}
+[5.501703] (auv_control) StdoutLine: {'line': b'[ 43%] Building C object CMakeFiles/auv_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/auv_control/srv/detail/inject_fault__type_support.c.o\n'}
+[5.521100] (-) TimerEvent: {}
+[5.623912] (-) TimerEvent: {}
+[5.656911] (auv_control) StdoutLine: {'line': b'[ 46%] Linking C shared library libauv_control__rosidl_typesupport_introspection_c.so\n'}
+[5.724019] (-) TimerEvent: {}
+[5.724989] (auv_control) StdoutLine: {'line': b'[ 48%] Linking CXX shared library libauv_control__rosidl_typesupport_cpp.so\n'}
+[5.751594] (auv_control) StdoutLine: {'line': b'[ 48%] Built target auv_control__rosidl_typesupport_introspection_c\n'}
+[5.790052] (auv_control) StdoutLine: {'line': b'[ 51%] Generating C type support dispatch for ROS interfaces\n'}
+[5.824140] (-) TimerEvent: {}
+[5.924704] (-) TimerEvent: {}
+[5.927845] (auv_control) StdoutLine: {'line': b'[ 51%] Built target auv_control__rosidl_typesupport_cpp\n'}
+[5.957015] (auv_control) StdoutLine: {'line': b'[ 53%] Linking CXX shared library libauv_control__rosidl_typesupport_fastrtps_cpp.so\n'}
+[6.013068] (auv_control) StdoutLine: {'line': b'[ 56%] Linking CXX shared library libauv_control__rosidl_typesupport_introspection_cpp.so\n'}
+[6.024815] (-) TimerEvent: {}
+[6.125101] (-) TimerEvent: {}
+[6.198925] (auv_control) StdoutLine: {'line': b'[ 56%] Built target auv_control__rosidl_typesupport_introspection_cpp\n'}
+[6.199205] (auv_control) StdoutLine: {'line': b'[ 56%] Built target auv_control__rosidl_typesupport_fastrtps_cpp\n'}
+[6.225203] (-) TimerEvent: {}
+[6.325432] (-) TimerEvent: {}
+[6.425657] (-) TimerEvent: {}
+[6.452885] (auv_control) StdoutLine: {'line': b'[ 58%] Linking CXX shared library libauv_control__rosidl_typesupport_fastrtps_c.so\n'}
+[6.503172] (auv_control) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/auv_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/auv_control/srv/inject_fault__type_support.cpp.o\n'}
+[6.525777] (-) TimerEvent: {}
+[6.580591] (auv_control) StdoutLine: {'line': b'[ 63%] Linking CXX shared library libauv_control__rosidl_typesupport_c.so\n'}
+[6.596565] (auv_control) StdoutLine: {'line': b'[ 63%] Built target auv_control__rosidl_typesupport_fastrtps_c\n'}
+[6.625893] (-) TimerEvent: {}
+[6.648744] (auv_control) StdoutLine: {'line': b'[ 63%] Built target auv_control__rosidl_typesupport_c\n'}
+[6.679983] (auv_control) StdoutLine: {'line': b'[ 63%] Built target auv_control\n'}
+[6.717458] (auv_control) StdoutLine: {'line': b'[ 65%] Generating Python code for ROS interfaces\n'}
+[6.726001] (-) TimerEvent: {}
+[6.826225] (-) TimerEvent: {}
+[6.926445] (-) TimerEvent: {}
+[7.026967] (-) TimerEvent: {}
+[7.127220] (-) TimerEvent: {}
+[7.227450] (-) TimerEvent: {}
+[7.327676] (-) TimerEvent: {}
+[7.427904] (-) TimerEvent: {}
+[7.473576] (auv_control) StdoutLine: {'line': b'[ 65%] Built target auv_control__py\n'}
+[7.501326] (auv_control) StdoutLine: {'line': b'[ 68%] Building C object CMakeFiles/auv_control__rosidl_generator_py.dir/rosidl_generator_py/auv_control/srv/_inject_fault_s.c.o\n'}
+[7.527981] (-) TimerEvent: {}
+[7.628186] (-) TimerEvent: {}
+[7.671505] (auv_control) StdoutLine: {'line': b'[ 70%] Linking C shared library rosidl_generator_py/auv_control/libauv_control__rosidl_generator_py.so\n'}
+[7.728289] (-) TimerEvent: {}
+[7.732017] (auv_control) StdoutLine: {'line': b'[ 70%] Built target auv_control__rosidl_generator_py\n'}
+[7.771522] (auv_control) StdoutLine: {'line': b'[ 73%] Building C object CMakeFiles/auv_control__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_c.c.o\n'}
+[7.773680] (auv_control) StdoutLine: {'line': b'[ 78%] Building C object CMakeFiles/auv_control__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[7.773955] (auv_control) StdoutLine: {'line': b'[ 78%] Building C object CMakeFiles/auv_control__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/auv_control/_auv_control_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[7.828596] (-) TimerEvent: {}
+[7.929473] (-) TimerEvent: {}
+[7.974058] (auv_control) StdoutLine: {'line': b'[ 80%] Linking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.016235] (auv_control) StdoutLine: {'line': b'[ 82%] Linking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.023293] (auv_control) StdoutLine: {'line': b'[ 85%] Linking C shared library rosidl_generator_py/auv_control/auv_control_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[8.029589] (-) TimerEvent: {}
+[8.045013] (auv_control) StdoutLine: {'line': b'[ 85%] Built target auv_control__rosidl_typesupport_introspection_c__pyext\n'}
+[8.101232] (auv_control) StdoutLine: {'line': b'[ 85%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext\n'}
+[8.107513] (auv_control) StdoutLine: {'line': b'[ 85%] Built target auv_control__rosidl_typesupport_c__pyext\n'}
+[8.129694] (-) TimerEvent: {}
+[8.229897] (-) TimerEvent: {}
+[8.330102] (-) TimerEvent: {}
+[8.430312] (-) TimerEvent: {}
+[8.530539] (-) TimerEvent: {}
+[8.630773] (-) TimerEvent: {}
+[8.730966] (-) TimerEvent: {}
+[8.831186] (-) TimerEvent: {}
+[8.931389] (-) TimerEvent: {}
+[9.031578] (-) TimerEvent: {}
+[9.131782] (-) TimerEvent: {}
+[9.232096] (-) TimerEvent: {}
+[9.332319] (-) TimerEvent: {}
+[9.432556] (-) TimerEvent: {}
+[9.532778] (-) TimerEvent: {}
+[9.632983] (-) TimerEvent: {}
+[9.733192] (-) TimerEvent: {}
+[9.833391] (-) TimerEvent: {}
+[9.933618] (-) TimerEvent: {}
+[10.033897] (-) TimerEvent: {}
+[10.134098] (-) TimerEvent: {}
+[10.234345] (-) TimerEvent: {}
+[10.334543] (-) TimerEvent: {}
+[10.434833] (-) TimerEvent: {}
+[10.535055] (-) TimerEvent: {}
+[10.635226] (-) TimerEvent: {}
+[10.735413] (-) TimerEvent: {}
+[10.835627] (-) TimerEvent: {}
+[10.935807] (-) TimerEvent: {}
+[11.035986] (-) TimerEvent: {}
+[11.136169] (-) TimerEvent: {}
+[11.236390] (-) TimerEvent: {}
+[11.336604] (-) TimerEvent: {}
+[11.436846] (-) TimerEvent: {}
+[11.471350] (auv_control) StdoutLine: {'line': b'[ 87%] Linking CXX executable reference_generator_node\n'}
+[11.536932] (-) TimerEvent: {}
+[11.637111] (-) TimerEvent: {}
+[11.737315] (-) TimerEvent: {}
+[11.750370] (auv_control) StdoutLine: {'line': b'[ 87%] Built target reference_generator_node\n'}
+[11.837407] (-) TimerEvent: {}
+[11.937607] (-) TimerEvent: {}
+[12.037809] (-) TimerEvent: {}
+[12.137955] (-) TimerEvent: {}
+[12.238146] (-) TimerEvent: {}
+[12.338330] (-) TimerEvent: {}
+[12.438521] (-) TimerEvent: {}
+[12.538711] (-) TimerEvent: {}
+[12.638920] (-) TimerEvent: {}
+[12.739080] (-) TimerEvent: {}
+[12.839284] (-) TimerEvent: {}
+[12.939467] (-) TimerEvent: {}
+[13.039676] (-) TimerEvent: {}
+[13.139842] (-) TimerEvent: {}
+[13.239989] (-) TimerEvent: {}
+[13.340194] (-) TimerEvent: {}
+[13.440399] (-) TimerEvent: {}
+[13.540606] (-) TimerEvent: {}
+[13.554645] (auv_control) StdoutLine: {'line': b'[ 90%] Linking CXX shared library libauv_control_core.so\n'}
+[13.640743] (-) TimerEvent: {}
+[13.740926] (-) TimerEvent: {}
+[13.822687] (auv_control) StdoutLine: {'line': b'[ 90%] Built target auv_control_core\n'}
+[13.841015] (-) TimerEvent: {}
+[13.845697] (auv_control) StdoutLine: {'line': b'[ 95%] Building CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o\n'}
+[13.845878] (auv_control) StdoutLine: {'line': b'[ 95%] Building CXX object CMakeFiles/test_allocator.dir/src/test_allocator.cpp.o\n'}
+[13.941144] (-) TimerEvent: {}
+[14.041320] (-) TimerEvent: {}
+[14.141522] (-) TimerEvent: {}
+[14.241720] (-) TimerEvent: {}
+[14.341926] (-) TimerEvent: {}
+[14.442145] (-) TimerEvent: {}
+[14.542364] (-) TimerEvent: {}
+[14.642578] (-) TimerEvent: {}
+[14.742748] (-) TimerEvent: {}
+[14.842964] (-) TimerEvent: {}
+[14.943174] (-) TimerEvent: {}
+[15.043408] (-) TimerEvent: {}
+[15.143670] (-) TimerEvent: {}
+[15.243894] (-) TimerEvent: {}
+[15.344090] (-) TimerEvent: {}
+[15.444296] (-) TimerEvent: {}
+[15.544495] (-) TimerEvent: {}
+[15.644743] (-) TimerEvent: {}
+[15.744923] (-) TimerEvent: {}
+[15.845104] (-) TimerEvent: {}
+[15.945299] (-) TimerEvent: {}
+[16.045490] (-) TimerEvent: {}
+[16.047592] (auv_control) StdoutLine: {'line': b'[ 97%] Linking CXX executable test_allocator\n'}
+[16.145598] (-) TimerEvent: {}
+[16.238817] (auv_control) StdoutLine: {'line': b'[ 97%] Built target test_allocator\n'}
+[16.245695] (-) TimerEvent: {}
+[16.345908] (-) TimerEvent: {}
+[16.446101] (-) TimerEvent: {}
+[16.546295] (-) TimerEvent: {}
+[16.646479] (-) TimerEvent: {}
+[16.746666] (-) TimerEvent: {}
+[16.846858] (-) TimerEvent: {}
+[16.947051] (-) TimerEvent: {}
+[17.047266] (-) TimerEvent: {}
+[17.147458] (-) TimerEvent: {}
+[17.247641] (-) TimerEvent: {}
+[17.347785] (-) TimerEvent: {}
+[17.447981] (-) TimerEvent: {}
+[17.548160] (-) TimerEvent: {}
+[17.648347] (-) TimerEvent: {}
+[17.737323] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:22: error: \xe2\x80\x98kNumThrusters\xe2\x80\x99 was not declared in this scope\n'}
+[17.737579] (auv_control) StderrLine: {'line': b'  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};\n'}
+[17.737702] (auv_control) StderrLine: {'line': b'      |                      ^~~~~~~~~~~~~\n'}
+[17.737828] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:35: error: template argument 2 is invalid\n'}
+[17.737930] (auv_control) StderrLine: {'line': b'  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};\n'}
+[17.738027] (auv_control) StderrLine: {'line': b'      |                                   ^\n'}
+[17.748439] (-) TimerEvent: {}
+[17.748650] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:530:25: error: \xe2\x80\x98kNumThrusters\xe2\x80\x99 was not declared in this scope\n'}
+[17.748843] (auv_control) StderrLine: {'line': b'  530 |   std::array<FaultRamp, kNumThrusters> ramps_{};\n'}
+[17.748968] (auv_control) StderrLine: {'line': b'      |                         ^~~~~~~~~~~~~\n'}
+[17.749087] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:530:38: error: template argument 2 is invalid\n'}
+[17.749207] (auv_control) StderrLine: {'line': b'  530 |   std::array<FaultRamp, kNumThrusters> ramps_{};\n'}
+[17.749324] (auv_control) StderrLine: {'line': b'      |                                      ^\n'}
+[17.848539] (-) TimerEvent: {}
+[17.889514] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:529:77: error: cannot convert \xe2\x80\x98<brace-enclosed initializer list>\xe2\x80\x99 to \xe2\x80\x98int\xe2\x80\x99 in initialization\n'}
+[17.889756] (auv_control) StderrLine: {'line': b'  529 |   std::array<double, kNumThrusters>    fault_{{1.0, 1.0, 1.0, 1.0, 1.0, 1.0}};\n'}
+[17.889906] (auv_control) StderrLine: {'line': b'      |                                                                             ^\n'}
+[17.895146] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In constructor \xe2\x80\x98auv_control::AUVController::AUVController()\xe2\x80\x99:\n'}
+[17.895343] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:93:12: error: \xe2\x80\x98class auv_control::TSFuzzyController\xe2\x80\x99 has no member named \xe2\x80\x98set_dt\xe2\x80\x99\n'}
+[17.895477] (auv_control) StderrLine: {'line': b'   93 |     fuzzy_.set_dt(1.0 / std::max(rate_hz, 1.0));\n'}
+[17.895605] (auv_control) StderrLine: {'line': b'      |            ^~~~~~\n'}
+[17.948637] (-) TimerEvent: {}
+[17.963045] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function \xe2\x80\x98void auv_control::AUVController::onInjectFault(std::shared_ptr<auv_control::srv::InjectFault_Request_<std::allocator<void> > >, std::shared_ptr<auv_control::srv::InjectFault_Response_<std::allocator<void> > >)\xe2\x80\x99:\n'}
+[17.963271] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:213:24: error: \xe2\x80\x98kNumThrusters\xe2\x80\x99 was not declared in this scope\n'}
+[17.963516] (auv_control) StderrLine: {'line': b'  213 |     if (id < 1 || id > kNumThrusters) {\n'}
+[17.963650] (auv_control) StderrLine: {'line': b'      |                        ^~~~~~~~~~~~~\n'}
+[17.963774] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:220:24: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[17.963895] (auv_control) StderrLine: {'line': b'  220 |     r.f_start  = fault_[r.idx];\n'}
+[17.964007] (auv_control) StderrLine: {'line': b'      |                        ^\n'}
+[17.964271] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:225:11: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[17.964397] (auv_control) StderrLine: {'line': b'  225 |     ramps_[r.idx] = r;\n'}
+[17.964507] (auv_control) StderrLine: {'line': b'      |           ^\n'}
+[17.964998] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function \xe2\x80\x98void auv_control::AUVController::step()\xe2\x80\x99:\n'}
+[17.965130] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:240:34: error: cannot convert \xe2\x80\x98int\xe2\x80\x99 to \xe2\x80\x98const std::array<double, 4>&\xe2\x80\x99\n'}
+[17.965244] (auv_control) StderrLine: {'line': b'  240 |     allocator_.set_fault_factors(fault_);\n'}
+[17.965354] (auv_control) StderrLine: {'line': b'      |                                  ^~~~~~\n'}
+[17.965462] (auv_control) StderrLine: {'line': b'      |                                  |\n'}
+[17.965569] (auv_control) StderrLine: {'line': b'      |                                  int\n'}
+[17.965675] (auv_control) StderrLine: {'line': b'In file included from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:50:\n'}
+[17.965802] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/thrust_allocator.hpp:43:56: note:   initializing argument 1 of \xe2\x80\x98void auv_control::ThrustAllocator::set_fault_factors(const std::array<double, 4>&)\xe2\x80\x99\n'}
+[17.965930] (auv_control) StderrLine: {'line': b'   43 |   void set_fault_factors(const std::array<double, 4> & f);\n'}
+[17.966041] (auv_control) StderrLine: {'line': b'      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^\n'}
+[17.966149] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:241:12: error: \xe2\x80\x98class auv_control::TSFuzzyController\xe2\x80\x99 has no member named \xe2\x80\x98set_fault_factors\xe2\x80\x99\n'}
+[17.966260] (auv_control) StderrLine: {'line': b'  241 |     fuzzy_.set_fault_factors(fault_);\n'}
+[17.966367] (auv_control) StderrLine: {'line': b'      |            ^~~~~~~~~~~~~~~~~\n'}
+[18.048749] (-) TimerEvent: {}
+[18.057785] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:35: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.058052] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.058209] (auv_control) StderrLine: {'line': b'      |                                   ^\n'}
+[18.058333] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:46: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.058458] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.058578] (auv_control) StderrLine: {'line': b'      |                                              ^\n'}
+[18.058696] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:57: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.058837] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.058972] (auv_control) StderrLine: {'line': b'      |                                                         ^\n'}
+[18.059094] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:68: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.059213] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.059343] (auv_control) StderrLine: {'line': b'      |                                                                    ^\n'}
+[18.059465] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:79: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.059586] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.059703] (auv_control) StderrLine: {'line': b'      |                                                                               ^\n'}
+[18.059840] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:90: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.059963] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.060084] (auv_control) StderrLine: {'line': b'      |                                                                                          ^\n'}
+[18.060204] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:15: error: no matching function for call to \xe2\x80\x98auv_control::AUVController::publishVec(rclcpp::Publisher<std_msgs::msg::Float64MultiArray_<std::allocator<void> > >::SharedPtr&, <brace-enclosed initializer list>)\xe2\x80\x99\n'}
+[18.060329] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.060451] (auv_control) StderrLine: {'line': b'      |     ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[18.060567] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:500:8: note: candidate: \xe2\x80\x98template<class PubT> void auv_control::AUVController::publishVec(PubT&, std::vector<double, std::allocator<double> >)\xe2\x80\x99\n'}
+[18.060690] (auv_control) StderrLine: {'line': b'  500 |   void publishVec(PubT & pub, std::vector<double> v) {\n'}
+[18.060833] (auv_control) StderrLine: {'line': b'      |        ^~~~~~~~~~\n'}
+[18.060955] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:500:8: note:   template argument deduction/substitution failed:\n'}
+[18.061077] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:299:15: note:   cannot convert \xe2\x80\x98{<expression error>, <expression error>, <expression error>, <expression error>, <expression error>, <expression error>}\xe2\x80\x99 (type \xe2\x80\x98<brace-enclosed initializer list>\xe2\x80\x99) to type \xe2\x80\x98std::vector<double, std::allocator<double> >\xe2\x80\x99\n'}
+[18.061209] (auv_control) StderrLine: {'line': b'  299 |     publishVec(pub_fault_, {fault_[0], fault_[1], fault_[2], fault_[3], fault_[4], fault_[5]});\n'}
+[18.061333] (auv_control) StderrLine: {'line': b'      |     ~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[18.065700] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function \xe2\x80\x98void auv_control::AUVController::updateReferenceFromTrajectory()\xe2\x80\x99:\n'}
+[18.065966] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:377:14: error: \xe2\x80\x98class auv_control::TSFuzzyController\xe2\x80\x99 has no member named \xe2\x80\x98reset_integral\xe2\x80\x99\n'}
+[18.066103] (auv_control) StderrLine: {'line': b'  377 |       fuzzy_.reset_integral();\n'}
+[18.066224] (auv_control) StderrLine: {'line': b'      |              ^~~~~~~~~~~~~~\n'}
+[18.106821] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp: In member function \xe2\x80\x98void auv_control::AUVController::updateFaults()\xe2\x80\x99:\n'}
+[18.107046] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:485:25: error: \xe2\x80\x98kNumThrusters\xe2\x80\x99 was not declared in this scope\n'}
+[18.107182] (auv_control) StderrLine: {'line': b'  485 |     for (int i = 0; i < kNumThrusters; ++i) {\n'}
+[18.107308] (auv_control) StderrLine: {'line': b'      |                         ^~~~~~~~~~~~~\n'}
+[18.107428] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:486:24: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.107571] (auv_control) StderrLine: {'line': b'  486 |       auto & r = ramps_[i];\n'}
+[18.107693] (auv_control) StderrLine: {'line': b'      |                        ^\n'}
+[18.107829] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:489:15: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.107930] (auv_control) StderrLine: {'line': b'  489 |         fault_[i] = r.f_target;\n'}
+[18.108021] (auv_control) StderrLine: {'line': b'      |               ^\n'}
+[18.108109] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:493:15: error: invalid types \xe2\x80\x98int[int]\xe2\x80\x99 for array subscript\n'}
+[18.108201] (auv_control) StderrLine: {'line': b'  493 |         fault_[i] = r.f_start + s * (r.f_target - r.f_start);\n'}
+[18.108293] (auv_control) StderrLine: {'line': b'      |               ^\n'}
+[18.148835] (-) TimerEvent: {}
+[18.249051] (-) TimerEvent: {}
+[18.349240] (-) TimerEvent: {}
+[18.449423] (-) TimerEvent: {}
+[18.549582] (-) TimerEvent: {}
+[18.649788] (-) TimerEvent: {}
+[18.750006] (-) TimerEvent: {}
+[18.835391] (auv_control) StderrLine: {'line': b'In file included from /usr/include/eigen3/Eigen/Core:164,\n'}
+[18.835551] (auv_control) StderrLine: {'line': b'                 from /usr/include/eigen3/Eigen/Dense:1,\n'}
+[18.835620] (auv_control) StderrLine: {'line': b'                 from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/auv_params.hpp:29,\n'}
+[18.835682] (auv_control) StderrLine: {'line': b'                 from /home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:48:\n'}
+[18.835764] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h: In instantiation of \xe2\x80\x98void Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 5, 1>; Src = Eigen::Matrix<double, 4, 1>; Func = Eigen::internal::assign_op<double, double>]\xe2\x80\x99:\n'}
+[18.835833] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:   required from \xe2\x80\x98Derived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 5, 1>]\xe2\x80\x99\n'}
+[18.835894] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:   required from \xe2\x80\x98Eigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 5, 1>]\xe2\x80\x99\n'}
+[18.835961] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:   required from \xe2\x80\x98Eigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; _Scalar = double; int _Rows = 5; int _Cols = 1; int _Options = 0; int _MaxRows = 5; int _MaxCols = 1]\xe2\x80\x99\n'}
+[18.836022] (auv_control) StderrLine: {'line': b'/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:247:59:   required from here\n'}
+[18.836079] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: error: static assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES\n'}
+[18.836137] (auv_control) StderrLine: {'line': b'  887 |   EIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE(ActualDstTypeCleaned,Src)\n'}
+[18.836194] (auv_control) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[18.836251] (auv_control) StderrLine: {'line': b'/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3: note: \xe2\x80\x98(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 5, 1> >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 4, 1> >::ret) == 0)) || ((((((int)Eigen::Matrix<double, 5, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 5, 1>::RowsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime))) && (((((int)Eigen::Matrix<double, 5, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 5, 1>::ColsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime)))))\xe2\x80\x99 evaluates to false\n'}
+[18.850091] (-) TimerEvent: {}
+[18.950281] (-) TimerEvent: {}
+[19.050478] (-) TimerEvent: {}
+[19.150664] (-) TimerEvent: {}
+[19.250849] (-) TimerEvent: {}
+[19.351009] (-) TimerEvent: {}
+[19.451213] (-) TimerEvent: {}
+[19.551378] (-) TimerEvent: {}
+[19.651596] (-) TimerEvent: {}
+[19.751785] (-) TimerEvent: {}
+[19.851957] (-) TimerEvent: {}
+[19.952146] (-) TimerEvent: {}
+[20.052367] (-) TimerEvent: {}
+[20.152529] (-) TimerEvent: {}
+[20.252721] (-) TimerEvent: {}
+[20.352887] (-) TimerEvent: {}
+[20.453049] (-) TimerEvent: {}
+[20.553248] (-) TimerEvent: {}
+[20.653455] (-) TimerEvent: {}
+[20.753663] (-) TimerEvent: {}
+[20.853821] (-) TimerEvent: {}
+[20.953979] (-) TimerEvent: {}
+[21.054143] (-) TimerEvent: {}
+[21.154353] (-) TimerEvent: {}
+[21.254521] (-) TimerEvent: {}
+[21.354688] (-) TimerEvent: {}
+[21.454875] (-) TimerEvent: {}
+[21.555062] (-) TimerEvent: {}
+[21.655318] (-) TimerEvent: {}
+[21.755504] (-) TimerEvent: {}
+[21.855676] (-) TimerEvent: {}
+[21.955857] (-) TimerEvent: {}
+[22.056017] (-) TimerEvent: {}
+[22.156210] (-) TimerEvent: {}
+[22.256386] (-) TimerEvent: {}
+[22.356583] (-) TimerEvent: {}
+[22.456802] (-) TimerEvent: {}
+[22.556960] (-) TimerEvent: {}
+[22.657160] (-) TimerEvent: {}
+[22.757349] (-) TimerEvent: {}
+[22.857566] (-) TimerEvent: {}
+[22.905624] (auv_control) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/auv_controller_node.dir/build.make:76: CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o] Error 1\n'}
+[22.906023] (auv_control) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:645: CMakeFiles/auv_controller_node.dir/all] Error 2\n'}
+[22.906320] (auv_control) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[22.908894] (auv_control) CommandEnded: {'returncode': 2}
+[22.920349] (auv_control) JobEnded: {'identifier': 'auv_control', 'rc': 2}
+[22.930790] (-) EventReactorShutdown: {}

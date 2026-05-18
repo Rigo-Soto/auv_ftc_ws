@@ -1,0 +1,56 @@
+[0.013s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
+[0.077s] [  7%] Built target auv_control__rosidl_generator_c
+[0.077s] [ 14%] Built target auv_control__rs
+[0.078s] [ 17%] Built target auv_control_core
+[0.079s] [ 19%] Built target auv_control__cpp
+[0.088s] [ 24%] Built target reference_generator_node
+[0.093s] [ 24%] Built target ament_cmake_python_copy_auv_control
+[0.115s] [ 31%] Built target auv_control__rosidl_typesupport_introspection_c
+[0.116s] [ 39%] Built target auv_control__rosidl_typesupport_c
+[0.117s] [ 46%] Built target auv_control__rosidl_typesupport_fastrtps_c
+[0.128s] [ 51%] Built target test_allocator
+[0.129s] [ 58%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[0.129s] [ 65%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[0.135s] [ 73%] Built target auv_control__rosidl_typesupport_cpp
+[0.154s] [35m[1mConsolidate compiler generated dependencies of target auv_controller_node[0m
+[0.161s] [ 73%] Built target auv_control
+[0.176s] [ 75%] [32mBuilding CXX object CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o[0m
+[0.183s] [ 78%] Built target auv_control__py
+[0.205s] [ 82%] Built target auv_control__rosidl_generator_py
+[0.234s] [ 87%] Built target auv_control__rosidl_typesupport_introspection_c__pyext
+[0.236s] [ 92%] Built target auv_control__rosidl_typesupport_c__pyext
+[0.243s] [ 97%] Built target auv_control__rosidl_typesupport_fastrtps_c__pyext
+[0.443s] running egg_info
+[0.444s] writing auv_control.egg-info/PKG-INFO
+[0.444s] writing dependency_links to auv_control.egg-info/dependency_links.txt
+[0.444s] writing top-level names to auv_control.egg-info/top_level.txt
+[0.451s] reading manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.452s] writing manifest file 'auv_control.egg-info/SOURCES.txt'
+[0.483s] [ 97%] Built target ament_cmake_python_build_auv_control_egg
+[3.795s] [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:[m[K In member function ‘[01m[Kvoid auv_control::NodoControlAUV::ciclo()[m[K’:
+[3.795s] [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:199:34:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Kstd::array<double, 4>[m[K’ to ‘[01m[Kconst std::array<double, 6>&[m[K’
+[3.795s]   199 |     asignador_.set_fault_factors([01;31m[Kfactores_falla_[m[K);
+[3.795s]       |                                  [01;31m[K^~~~~~~~~~~~~~~[m[K
+[3.795s]       |                                  [01;31m[K|[m[K
+[3.795s]       |                                  [01;31m[Kstd::array<double, 4>[m[K
+[3.795s] In file included from [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:46[m[K:
+[3.795s] [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/thrust_allocator.hpp:43:68:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kvoid auv_control::ThrustAllocator::set_fault_factors(const std::array<double, 6>&)[m[K’
+[3.796s]    43 |   void set_fault_factors([01;36m[Kconst std::array<double, kNumThrusters> & f[m[K);
+[3.796s]       |                          [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[4.618s] In file included from [01m[K/usr/include/eigen3/Eigen/Core:164[m[K,
+[4.618s]                  from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K,
+[4.618s]                  from [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/include/auv_control/auv_params.hpp:18[m[K,
+[4.618s]                  from [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:44[m[K:
+[4.618s] /usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h: In instantiation of ‘[01m[Kvoid Eigen::internal::call_assignment_no_alias(Dst&, const Src&, const Func&) [with Dst = Eigen::Matrix<double, 6, 1>; Src = Eigen::Matrix<double, 4, 1>; Func = Eigen::internal::assign_op<double, double>][m[K’:
+[4.618s] [01m[K/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:797:41:[m[K   required from ‘[01m[KDerived& Eigen::PlainObjectBase<Derived>::_set_noalias(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 6, 1>][m[K’
+[4.619s] [01m[K/usr/include/eigen3/Eigen/src/Core/PlainObjectBase.h:594:19:[m[K   required from ‘[01m[KEigen::PlainObjectBase<Derived>::PlainObjectBase(const Eigen::DenseBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; Derived = Eigen::Matrix<double, 6, 1>][m[K’
+[4.619s] [01m[K/usr/include/eigen3/Eigen/src/Core/Matrix.h:423:29:[m[K   required from ‘[01m[KEigen::Matrix<_Scalar, _Rows, _Cols, _Options, _MaxRows, _MaxCols>::Matrix(const Eigen::EigenBase<OtherDerived>&) [with OtherDerived = Eigen::Matrix<double, 4, 1>; _Scalar = double; int _Rows = 6; int _Cols = 1; int _Options = 0; int _MaxRows = 6; int _MaxCols = 1][m[K’
+[4.619s] [01m[K/home/rigosoto/Desktop/auv_ftc_ws/src/auv_control/src/auv_controller_node.cpp:203:76:[m[K   required from here
+[4.619s] [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3:[m[K [01;31m[Kerror: [m[Kstatic assertion failed: YOU_MIXED_MATRICES_OF_DIFFERENT_SIZES
+[4.619s]   887 |   [01;31m[KEIGEN_STATIC_ASSERT_SAME_MATRIX_SIZE[m[K(ActualDstTypeCleaned,Src)
+[4.619s]       |   [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[4.619s] [01m[K/usr/include/eigen3/Eigen/src/Core/AssignEvaluator.h:887:3:[m[K [01;36m[Knote: [m[K‘[01m[K(((((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 6, 1> >::ret) == 0) && (((int)Eigen::internal::size_of_xpr_at_compile_time<Eigen::Matrix<double, 4, 1> >::ret) == 0)) || ((((((int)Eigen::Matrix<double, 6, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 6, 1>::RowsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::RowsAtCompileTime))) && (((((int)Eigen::Matrix<double, 6, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic)) || (((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime) == ((int)Eigen::Dynamic))) || (((int)Eigen::Matrix<double, 6, 1>::ColsAtCompileTime) == ((int)Eigen::Matrix<double, 4, 1>::ColsAtCompileTime)))))[m[K’ evaluates to false
+[8.573s] gmake[2]: *** [CMakeFiles/auv_controller_node.dir/build.make:76: CMakeFiles/auv_controller_node.dir/src/auv_controller_node.cpp.o] Error 1
+[8.573s] gmake[1]: *** [CMakeFiles/Makefile2:645: CMakeFiles/auv_controller_node.dir/all] Error 2
+[8.573s] gmake: *** [Makefile:146: all] Error 2
+[8.576s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8

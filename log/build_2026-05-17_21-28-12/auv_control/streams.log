@@ -1,0 +1,19 @@
+[0.010s] Invoking command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
+[0.057s] [35m[1mConsolidate compiler generated dependencies of target auv_control_core[0m
+[0.068s] [  2%] Built target auv_control__cpp
+[0.072s] [  4%] Built target auv_control__rs
+[0.072s] [ 12%] Built target auv_control__rosidl_generator_c
+[0.072s] failed to create symbolic link '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control/ament_cmake_python/auv_control/auv_control' because existing path cannot be removed: Is a directory
+[0.073s] gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_auv_control.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_auv_control] Error 1
+[0.073s] gmake[1]: *** [CMakeFiles/Makefile2:448: CMakeFiles/ament_cmake_python_symlink_auv_control.dir/all] Error 2
+[0.073s] gmake[1]: *** Waiting for unfinished jobs....
+[0.082s] [35m[1mConsolidate compiler generated dependencies of target auv_control__rosidl_typesupport_fastrtps_cpp[0m
+[0.082s] [ 17%] Built target reference_generator_node
+[0.083s] [ 24%] Built target auv_control_core
+[0.084s] [35m[1mConsolidate compiler generated dependencies of target auv_control__rosidl_typesupport_cpp[0m
+[0.084s] [35m[1mConsolidate compiler generated dependencies of target auv_control__rosidl_typesupport_introspection_cpp[0m
+[0.097s] [ 31%] Built target auv_control__rosidl_typesupport_fastrtps_cpp
+[0.098s] [ 43%] Built target auv_control__rosidl_typesupport_introspection_cpp
+[0.098s] [ 46%] Built target auv_control__rosidl_typesupport_cpp
+[0.099s] gmake: *** [Makefile:146: all] Error 2
+[0.101s] Invoked command in '/home/rigosoto/Desktop/auv_ftc_ws/build/auv_control' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/rigosoto/Desktop/auv_ftc_ws/build/auv_control -- -j8 -l8
